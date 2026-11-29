@@ -1,23 +1,23 @@
 {
   "metadata": {
-    "last_updated_iso": "2026-11-28T16:36:37.562961+00:00",
-    "last_updated_fa": "7 آذر 1405 - 16:36",
+    "last_updated_iso": "2026-11-29T16:41:22.434271+00:00",
+    "last_updated_fa": "8 آذر 1405 - 16:41",
     "schedule_info": "آپدیت خودکار روزانه ساعت ۱۰:۰۰ صبح (تهران)",
     "total_products": 166,
-    "in_top_5_count": 18,
-    "in_top_3_count": 18,
-    "higher_than_top_5_count": 52,
-    "higher_than_top_3_count": 52,
+    "in_top_5_count": 19,
+    "in_top_3_count": 19,
+    "higher_than_top_5_count": 51,
+    "higher_than_top_3_count": 51,
     "lower_than_top_1_count": 8,
     "no_royal_count": 86,
     "no_torob_count": 2,
-    "alerts_total": 60,
+    "alerts_total": 59,
     "new_count": 89,
     "stock_count": 77,
     "total_inventory_quantity": 670,
     "total_inventory_royal_value": 7100043700,
-    "total_inventory_market_value": 6421128435,
-    "duration_seconds": 3003.0
+    "total_inventory_market_value": 6417888465,
+    "duration_seconds": 3154.7
   },
   "items": [
     {
@@ -72,7 +72,7 @@
         12331000,
         12331000
       ],
-      "last_checked": "2026-11-28T15:46:34.573887+00:00"
+      "last_checked": "2026-11-29T15:48:47.773231+00:00"
     },
     {
       "id": "royal_2",
@@ -92,9 +92,9 @@
       "suggested_price": 15240000,
       "torob_1": 17100000,
       "torob_2": 17990000,
-      "torob_3": 17990000,
-      "torob_4": 18810000,
-      "torob_5": 19990000,
+      "torob_3": 18810000,
+      "torob_4": 19990000,
+      "torob_5": 19999000,
       "torob_price": 17100000,
       "initial_torob_price": 14590000,
       "current_torob_price": 17100000,
@@ -106,13 +106,13 @@
       "top3_status": "higher_than_top_5",
       "top5_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
       "top3_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
-      "top5_rank_label": "+4,524,600 ت از رتبه 5 ترب (+22.6%)",
-      "top3_rank_label": "+4,524,600 ت از رتبه 5 ترب (+22.6%)",
-      "top5_explanation": "قیمت رویال 4,524,600 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
-      "top3_explanation": "قیمت رویال 4,524,600 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top5_rank_label": "+4,515,600 ت از رتبه 5 ترب (+22.6%)",
+      "top3_rank_label": "+4,515,600 ت از رتبه 5 ترب (+22.6%)",
+      "top5_explanation": "قیمت رویال 4,515,600 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top3_explanation": "قیمت رویال 4,515,600 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
       "is_alert": true,
       "alert_level": "danger",
-      "diff_from_target": 4524600,
+      "diff_from_target": 4515600,
       "royaldigi_url": "https://royaldigi.ir/product/netbox-mobo-edition/",
       "torob_url": "https://torob.com/p/7fe65d08-aa4d-4d44-8d04-3d140bc231f1/",
       "digikala_url": "https://www.digikala.com/product/dkp-14812728/",
@@ -126,7 +126,7 @@
         24514600,
         24514600
       ],
-      "last_checked": "2026-11-28T15:46:56.927549+00:00"
+      "last_checked": "2026-11-29T15:49:09.652088+00:00"
     },
     {
       "id": "royal_3",
@@ -146,7 +146,7 @@
       "suggested_price": 13500000,
       "torob_1": 12990000,
       "torob_2": 12990000,
-      "torob_3": 12990000,
+      "torob_3": 13990000,
       "torob_4": 13990000,
       "torob_5": 13990000,
       "torob_price": 12990000,
@@ -180,7 +180,7 @@
         19892400,
         19892400
       ],
-      "last_checked": "2026-11-28T15:47:17.712932+00:00"
+      "last_checked": "2026-11-29T15:49:27.308618+00:00"
     },
     {
       "id": "royal_6",
@@ -200,9 +200,9 @@
       "suggested_price": 4900000,
       "torob_1": 4000000,
       "torob_2": 5690000,
-      "torob_3": 6300000,
-      "torob_4": 6450000,
-      "torob_5": 6600000,
+      "torob_3": 5850000,
+      "torob_4": 6300000,
+      "torob_5": 6450000,
       "torob_price": 4000000,
       "initial_torob_price": 4500000,
       "current_torob_price": 4000000,
@@ -214,13 +214,13 @@
       "top3_status": "higher_than_top_5",
       "top5_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
       "top3_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
-      "top5_rank_label": "+548,900 ت از رتبه 5 ترب (+8.3%)",
-      "top3_rank_label": "+548,900 ت از رتبه 5 ترب (+8.3%)",
-      "top5_explanation": "قیمت رویال 548,900 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
-      "top3_explanation": "قیمت رویال 548,900 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top5_rank_label": "+698,900 ت از رتبه 5 ترب (+10.8%)",
+      "top3_rank_label": "+698,900 ت از رتبه 5 ترب (+10.8%)",
+      "top5_explanation": "قیمت رویال 698,900 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top3_explanation": "قیمت رویال 698,900 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
       "is_alert": true,
       "alert_level": "danger",
-      "diff_from_target": 548900,
+      "diff_from_target": 698900,
       "royaldigi_url": "https://royaldigi.ir/product/irancell-fd-i40-e2/",
       "torob_url": "https://torob.com/p/7dd0d153-e8be-4fff-9bab-d146a7b29955/",
       "digikala_url": "https://www.digikala.com/product/dkp-9519081/",
@@ -234,7 +234,7 @@
         7148900,
         7148900
       ],
-      "last_checked": "2026-11-28T15:47:39.643683+00:00"
+      "last_checked": "2026-11-29T15:49:47.498410+00:00"
     },
     {
       "id": "royal_7",
@@ -256,7 +256,7 @@
       "torob_2": 8590000,
       "torob_3": 9106000,
       "torob_4": 9500000,
-      "torob_5": null,
+      "torob_5": 9980000,
       "torob_price": 7950000,
       "initial_torob_price": 6400000,
       "current_torob_price": 7950000,
@@ -288,7 +288,7 @@
         8789000,
         8789000
       ],
-      "last_checked": "2026-11-28T15:48:00.296906+00:00"
+      "last_checked": "2026-11-29T15:50:07.105094+00:00"
     },
     {
       "id": "royal_4",
@@ -306,35 +306,35 @@
       "initial_royaldigi_price": 4640000,
       "current_royaldigi_price": 7150000,
       "suggested_price": 3970000,
-      "torob_1": 5472000,
-      "torob_2": 5699000,
-      "torob_3": 5800000,
-      "torob_4": 5899700,
-      "torob_5": 5900000,
-      "torob_price": 5472000,
+      "torob_1": 4599936,
+      "torob_2": 5472000,
+      "torob_3": 5699000,
+      "torob_4": 5800000,
+      "torob_5": 5899700,
+      "torob_price": 4599936,
       "initial_torob_price": 3900000,
-      "current_torob_price": 5472000,
+      "current_torob_price": 4599936,
       "digikala_price": 4250000,
       "initial_digikala_price": 4250000,
       "current_digikala_price": 4250000,
-      "market_avg_price": 4861000,
+      "market_avg_price": 4424968,
       "top5_status": "higher_than_top_5",
       "top3_status": "higher_than_top_5",
       "top5_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
       "top3_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
-      "top5_rank_label": "+1,250,000 ت از رتبه 5 ترب (+21.2%)",
-      "top3_rank_label": "+1,250,000 ت از رتبه 5 ترب (+21.2%)",
-      "top5_explanation": "قیمت رویال 1,250,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
-      "top3_explanation": "قیمت رویال 1,250,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top5_rank_label": "+1,250,300 ت از رتبه 5 ترب (+21.2%)",
+      "top3_rank_label": "+1,250,300 ت از رتبه 5 ترب (+21.2%)",
+      "top5_explanation": "قیمت رویال 1,250,300 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top3_explanation": "قیمت رویال 1,250,300 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
       "is_alert": true,
       "alert_level": "danger",
-      "diff_from_target": 1250000,
+      "diff_from_target": 1250300,
       "royaldigi_url": "https://royaldigi.ir/product/d-link-dsl-124-stock/",
       "torob_url": "https://torob.com/p/601c1bf7-868c-4efe-afd1-f4b867c16624/",
       "digikala_url": "https://www.digikala.com/product/dkp-2550885/",
       "notes": "دوتا باز شده یکی در حد نو یکی نو بقیه همه پلمپ بدون گارانتی  و ده تا اضافه شد که یکی باز شده ولی نو هست بقیه همه نو و پلمپ",
       "item_val_royal": 107250000,
-      "item_val_market": 72915000,
+      "item_val_market": 66374520,
       "sparkline": [
         7150000,
         7150000,
@@ -342,7 +342,7 @@
         7150000,
         7150000
       ],
-      "last_checked": "2026-11-28T15:48:23.030669+00:00"
+      "last_checked": "2026-11-29T15:50:27.646533+00:00"
     },
     {
       "id": "royal_10",
@@ -396,7 +396,7 @@
         1760000,
         1760000
       ],
-      "last_checked": "2026-11-28T15:48:42.327332+00:00"
+      "last_checked": "2026-11-29T15:50:47.949318+00:00"
     },
     {
       "id": "royal_12",
@@ -416,9 +416,9 @@
       "suggested_price": null,
       "torob_1": 95000,
       "torob_2": 110300,
-      "torob_3": 126729,
-      "torob_4": 142450,
-      "torob_5": 143200,
+      "torob_3": 117800,
+      "torob_4": 132250,
+      "torob_5": 142450,
       "torob_price": 95000,
       "initial_torob_price": null,
       "current_torob_price": 95000,
@@ -450,7 +450,7 @@
         100000,
         100000
       ],
-      "last_checked": "2026-11-28T15:49:03.983730+00:00"
+      "last_checked": "2026-11-29T15:51:06.957828+00:00"
     },
     {
       "id": "royal_8",
@@ -471,8 +471,8 @@
       "torob_1": 10200000,
       "torob_2": 10487000,
       "torob_3": 10500000,
-      "torob_4": 10500000,
-      "torob_5": 10550000,
+      "torob_4": 10550000,
+      "torob_5": 10599000,
       "torob_price": 10200000,
       "initial_torob_price": 8900000,
       "current_torob_price": 10200000,
@@ -484,13 +484,13 @@
       "top3_status": "higher_than_top_5",
       "top5_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
       "top3_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
-      "top5_rank_label": "+1,029,700 ت از رتبه 5 ترب (+9.8%)",
-      "top3_rank_label": "+1,029,700 ت از رتبه 5 ترب (+9.8%)",
-      "top5_explanation": "قیمت رویال 1,029,700 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
-      "top3_explanation": "قیمت رویال 1,029,700 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top5_rank_label": "+980,700 ت از رتبه 5 ترب (+9.3%)",
+      "top3_rank_label": "+980,700 ت از رتبه 5 ترب (+9.3%)",
+      "top5_explanation": "قیمت رویال 980,700 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top3_explanation": "قیمت رویال 980,700 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
       "is_alert": true,
       "alert_level": "danger",
-      "diff_from_target": 1029700,
+      "diff_from_target": 980700,
       "royaldigi_url": "https://royaldigi.ir/product/irancell-tf-i60-s1-stock/",
       "torob_url": "https://torob.com/p/3f4bb37d-893b-4742-9309-51abed232a46/",
       "digikala_url": "https://www.digikala.com/product/dkp-6221928/",
@@ -504,7 +504,7 @@
         11579700,
         11579700
       ],
-      "last_checked": "2026-11-28T15:49:16.984271+00:00"
+      "last_checked": "2026-11-29T15:51:24.464076+00:00"
     },
     {
       "id": "royal_11",
@@ -558,7 +558,7 @@
         9559000,
         9559000
       ],
-      "last_checked": "2026-11-28T15:49:36.621078+00:00"
+      "last_checked": "2026-11-29T15:51:44.483335+00:00"
     },
     {
       "id": "royal_13",
@@ -576,35 +576,35 @@
       "initial_royaldigi_price": null,
       "current_royaldigi_price": 4950000,
       "suggested_price": 7310000,
-      "torob_1": 5145000,
-      "torob_2": 5450000,
-      "torob_3": 5500000,
-      "torob_4": 5600000,
-      "torob_5": 5620000,
-      "torob_price": 5145000,
+      "torob_1": 5450000,
+      "torob_2": 5500000,
+      "torob_3": 5600000,
+      "torob_4": 5640000,
+      "torob_5": 5680000,
+      "torob_price": 5450000,
       "initial_torob_price": 7265700,
-      "current_torob_price": 5145000,
+      "current_torob_price": 5450000,
       "digikala_price": null,
       "initial_digikala_price": null,
       "current_digikala_price": null,
-      "market_avg_price": 5145000,
+      "market_avg_price": 5450000,
       "top5_status": "lower_than_top_1",
       "top3_status": "lower_than_top_1",
       "top5_badge": "⚠️ اخطار: ارزان‌تر از رتبه ۱ (سود سوخته)",
       "top3_badge": "⚠️ اخطار: ارزان‌تر از رتبه ۱ (سود سوخته)",
-      "top5_rank_label": "-195,000 ت از کف ترب (-3.8%)",
-      "top3_rank_label": "-195,000 ت از کف ترب (-3.8%)",
-      "top5_explanation": "قیمت رویال 195,000 تومان از کف ترب ارزان‌تر است (کاهش بی‌دلیل سود).",
-      "top3_explanation": "قیمت رویال 195,000 تومان از کف ترب ارزان‌تر است (کاهش بی‌دلیل سود).",
+      "top5_rank_label": "-500,000 ت از کف ترب (-9.2%)",
+      "top3_rank_label": "-500,000 ت از کف ترب (-9.2%)",
+      "top5_explanation": "قیمت رویال 500,000 تومان از کف ترب ارزان‌تر است (کاهش بی‌دلیل سود).",
+      "top3_explanation": "قیمت رویال 500,000 تومان از کف ترب ارزان‌تر است (کاهش بی‌دلیل سود).",
       "is_alert": true,
       "alert_level": "warning",
-      "diff_from_target": -195000,
+      "diff_from_target": -500000,
       "royaldigi_url": "https://royaldigi.ir/product/alcatel-bt70-ee70/",
       "torob_url": "https://torob.com/p/8136113b-02d9-4007-84f2-42cd20cd8f1c/%D9%85%D9%88%D8%AF%D9%85-45g-%D9%82%D8%A7%D8%A8%D9%84-%D8%AD%D9%85%D9%84-%D8%A7%D9%84%DA%A9%D8%A7%D8%AA%D9%84-%D9%85%D8%AF%D9%84-bt70/",
       "digikala_url": "https://www.digikala.com/product/dkp-14549673/%D9%85%D9%88%D8%AF%D9%85-%D9%82%D8%A7%D8%A8%D9%84-%D8%AD%D9%85%D9%84-%D8%A2%D9%84%DA%A9%D8%A7%D8%AA%D9%84-%D9%85%D8%AF%D9%84-bt70-%D8%A8%D8%A7-%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-45g-cat7-%D8%B3%D8%B1%D8%B9%D8%AA-%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF-%D8%AA%D8%A7-300mbps-%D9%88-%D8%A2%D9%BE%D9%84%D9%88%D8%AF-%D8%AA%D8%A7-100mbps-%D9%88%D8%A7%DB%8C%D9%81%D8%A7%DB%8C-%D8%AF%D9%88-%D8%A8%D8%A7%D9%86%D8%AF%D9%87-24ghz-%D9%88-5ghz-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1%D8%AF-80211abgnac-%D8%B4%D8%A7%D8%B1%DA%98%D8%AF%D9%87%DB%8C-%D8%A8%D8%A7%D8%AA%D8%B1%DB%8C-%D8%AA%D8%A7-8-%D8%B3%D8%A7%D8%B9%D8%AA-%D9%88-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-%D9%87%D9%85%D8%B2%D9%85%D8%A7%D9%86-20-%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1/",
       "notes": "همه کار کرده سالم بدون گارانتی",
       "item_val_royal": 49500000,
-      "item_val_market": 51450000,
+      "item_val_market": 54500000,
       "sparkline": [
         4950000,
         4950000,
@@ -612,7 +612,7 @@
         4950000,
         4950000
       ],
-      "last_checked": "2026-11-28T15:49:56.647862+00:00"
+      "last_checked": "2026-11-29T15:52:04.609698+00:00"
     },
     {
       "id": "royal_19",
@@ -630,35 +630,35 @@
       "initial_royaldigi_price": 10200000,
       "current_royaldigi_price": 10200000,
       "suggested_price": 10180000,
-      "torob_1": 14000000,
-      "torob_2": 14200000,
-      "torob_3": 15500000,
-      "torob_4": 16000000,
-      "torob_5": 18975000,
-      "torob_price": 14000000,
+      "torob_1": 14500000,
+      "torob_2": 15000000,
+      "torob_3": 15300000,
+      "torob_4": 15500000,
+      "torob_5": 16200000,
+      "torob_price": 14500000,
       "initial_torob_price": 9100000,
-      "current_torob_price": 14000000,
+      "current_torob_price": 14500000,
       "digikala_price": 9500000,
       "initial_digikala_price": 9500000,
       "current_digikala_price": 9500000,
-      "market_avg_price": 11750000,
+      "market_avg_price": 12000000,
       "top5_status": "lower_than_top_1",
       "top3_status": "lower_than_top_1",
       "top5_badge": "⚠️ اخطار: ارزان‌تر از رتبه ۱ (سود سوخته)",
       "top3_badge": "⚠️ اخطار: ارزان‌تر از رتبه ۱ (سود سوخته)",
-      "top5_rank_label": "-3,800,000 ت از کف ترب (-27.1%)",
-      "top3_rank_label": "-3,800,000 ت از کف ترب (-27.1%)",
-      "top5_explanation": "قیمت رویال 3,800,000 تومان از کف ترب ارزان‌تر است (کاهش بی‌دلیل سود).",
-      "top3_explanation": "قیمت رویال 3,800,000 تومان از کف ترب ارزان‌تر است (کاهش بی‌دلیل سود).",
+      "top5_rank_label": "-4,300,000 ت از کف ترب (-29.7%)",
+      "top3_rank_label": "-4,300,000 ت از کف ترب (-29.7%)",
+      "top5_explanation": "قیمت رویال 4,300,000 تومان از کف ترب ارزان‌تر است (کاهش بی‌دلیل سود).",
+      "top3_explanation": "قیمت رویال 4,300,000 تومان از کف ترب ارزان‌تر است (کاهش بی‌دلیل سود).",
       "is_alert": true,
       "alert_level": "warning",
-      "diff_from_target": -3800000,
+      "diff_from_target": -4300000,
       "royaldigi_url": null,
       "torob_url": "https://torob.com/p/f2f2f919-71e4-4806-921c-314cc82f4fb6/%D9%85%D9%88%D8%AF%D9%85-%D9%81%DB%8C%D8%A8%D8%B1-%D9%86%D9%88%D8%B1%DB%8C-%D8%B2%D9%88%D9%84%D8%AA%D8%B1%DB%8C%DA%A9%D8%B3-%D9%85%D8%AF%D9%84-zg8192x-%D8%AF%D9%88%D8%A8%D8%A7%D9%86%D8%AF/",
       "digikala_url": null,
       "notes": "همه گارانتی 3 ساله زلتریکس",
       "item_val_royal": 81600000,
-      "item_val_market": 94000000,
+      "item_val_market": 96000000,
       "sparkline": [
         10200000,
         10200000,
@@ -666,7 +666,7 @@
         10200000,
         10200000
       ],
-      "last_checked": "2026-11-28T15:50:17.368482+00:00"
+      "last_checked": "2026-11-29T15:52:25.232247+00:00"
     },
     {
       "id": "royal_18",
@@ -685,10 +685,10 @@
       "current_royaldigi_price": 19850000,
       "suggested_price": 12880000,
       "torob_1": 3000000,
-      "torob_2": 3900000,
+      "torob_2": 5800000,
       "torob_3": 6400000,
-      "torob_4": 6500000,
-      "torob_5": 6600000,
+      "torob_4": 6600000,
+      "torob_5": 6800000,
       "torob_price": 3000000,
       "initial_torob_price": 11480000,
       "current_torob_price": 3000000,
@@ -700,13 +700,13 @@
       "top3_status": "higher_than_top_5",
       "top5_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
       "top3_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
-      "top5_rank_label": "+13,250,000 ت از رتبه 5 ترب (+200.8%)",
-      "top3_rank_label": "+13,250,000 ت از رتبه 5 ترب (+200.8%)",
-      "top5_explanation": "قیمت رویال 13,250,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
-      "top3_explanation": "قیمت رویال 13,250,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top5_rank_label": "+13,050,000 ت از رتبه 5 ترب (+191.9%)",
+      "top3_rank_label": "+13,050,000 ت از رتبه 5 ترب (+191.9%)",
+      "top5_explanation": "قیمت رویال 13,050,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top3_explanation": "قیمت رویال 13,050,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
       "is_alert": true,
       "alert_level": "danger",
-      "diff_from_target": 13250000,
+      "diff_from_target": 13050000,
       "royaldigi_url": "https://royaldigi.ir/product/zlt-x28/",
       "torob_url": "https://torob.com/p/3c30f058-1029-4340-b649-1cec495a6371/%D9%85%D9%88%D8%AF%D9%85-%D8%AF%D9%88-%D8%B2%D8%AF-%D8%A7%D9%84-%D8%AA%DB%8C-%D9%85%D8%AF%D9%84-x28-%D8%A7%D8%B3%D8%AA%D9%88%DA%A9/",
       "digikala_url": "https://www.digikala.com/product/dkp-14876965/%D9%85%D9%88%D8%AF%D9%85-5g-%D8%B1%D9%88%D9%85%DB%8C%D8%B2%DB%8C-zlt-x28-%D8%A8%D8%A7-%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-%D9%87%D9%85%D9%87-%D8%B3%DB%8C%D9%85%DA%A9%D8%A7%D8%B1%D8%AA%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%DB%8C%D9%81%D8%A7%DB%8C-6-%D8%B3%D8%B1%D8%B9%D8%AA-%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF-4-%DA%AF%DB%8C%DA%AF%D8%A7%D8%A8%DB%8C%D8%AA-%D8%A8%D8%B1-%D8%AB%D8%A7%D9%86%DB%8C%D9%87-%D9%82%D8%A7%D8%A8%D9%84%DB%8C%D8%AA-%D8%AA%D8%AC%D9%85%DB%8C%D8%B9-%D8%A8%D8%A7%D9%86%D8%AF-%D9%BE%D9%86%D9%84-%D8%B3%D9%88%D9%BE%D8%B1-%D8%A7%D8%AF%D9%85%DB%8C%D9%86-%D8%AF%D8%A7%D8%A6%D9%85%DB%8C-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-usb-type-c-%D9%88-lan/",
@@ -720,7 +720,7 @@
         19850000,
         19850000
       ],
-      "last_checked": "2026-11-28T15:50:21.698183+00:00"
+      "last_checked": "2026-11-29T15:52:29.854287+00:00"
     },
     {
       "id": "royal_23",
@@ -741,8 +741,8 @@
       "torob_1": 1111,
       "torob_2": 8000000,
       "torob_3": 8000000,
-      "torob_4": 8000000,
-      "torob_5": 8107000,
+      "torob_4": 8107000,
+      "torob_5": 8150000,
       "torob_price": 1111,
       "initial_torob_price": 6200000,
       "current_torob_price": 1111,
@@ -754,13 +754,13 @@
       "top3_status": "higher_than_top_5",
       "top5_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
       "top3_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
-      "top5_rank_label": "+691,900 ت از رتبه 5 ترب (+8.5%)",
-      "top3_rank_label": "+691,900 ت از رتبه 5 ترب (+8.5%)",
-      "top5_explanation": "قیمت رویال 691,900 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
-      "top3_explanation": "قیمت رویال 691,900 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top5_rank_label": "+648,900 ت از رتبه 5 ترب (+8.0%)",
+      "top3_rank_label": "+648,900 ت از رتبه 5 ترب (+8.0%)",
+      "top5_explanation": "قیمت رویال 648,900 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top3_explanation": "قیمت رویال 648,900 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
       "is_alert": true,
       "alert_level": "danger",
-      "diff_from_target": 691900,
+      "diff_from_target": 648900,
       "royaldigi_url": "https://royaldigi.ir/product/tp-link-archer-c60/",
       "torob_url": "https://torob.com/p/5d00374d-afa7-42ac-9f67-3ccba7601c8f/",
       "digikala_url": "https://www.digikala.com/product/dkp-5965292/",
@@ -774,7 +774,7 @@
         8798900,
         8798900
       ],
-      "last_checked": "2026-11-28T15:50:39.124117+00:00"
+      "last_checked": "2026-11-29T15:52:49.972852+00:00"
     },
     {
       "id": "royal_20",
@@ -793,10 +793,10 @@
       "current_royaldigi_price": 4620000,
       "suggested_price": 4240000,
       "torob_1": 5450000,
-      "torob_2": 5540000,
+      "torob_2": 5500000,
       "torob_3": 5600000,
-      "torob_4": 5796000,
-      "torob_5": 5800000,
+      "torob_4": 5700000,
+      "torob_5": 5740000,
       "torob_price": 5450000,
       "initial_torob_price": 4195000,
       "current_torob_price": 5450000,
@@ -828,7 +828,7 @@
         4620000,
         4620000
       ],
-      "last_checked": "2026-11-28T15:50:59.833605+00:00"
+      "last_checked": "2026-11-29T15:53:11.550785+00:00"
     },
     {
       "id": "royal_16",
@@ -882,7 +882,7 @@
         15814700,
         15814700
       ],
-      "last_checked": "2026-11-28T15:51:20.998932+00:00"
+      "last_checked": "2026-11-29T15:53:31.981529+00:00"
     },
     {
       "id": "royal_30",
@@ -900,35 +900,35 @@
       "initial_royaldigi_price": null,
       "current_royaldigi_price": 9620000,
       "suggested_price": 11000000,
-      "torob_1": 12200000,
-      "torob_2": 13000000,
-      "torob_3": 18000000,
-      "torob_4": 26000000,
-      "torob_5": 33000000,
-      "torob_price": 12200000,
+      "torob_1": 13500000,
+      "torob_2": 18000000,
+      "torob_3": 26000000,
+      "torob_4": 33000000,
+      "torob_5": null,
+      "torob_price": 13500000,
       "initial_torob_price": 9250000,
-      "current_torob_price": 12200000,
+      "current_torob_price": 13500000,
       "digikala_price": null,
       "initial_digikala_price": null,
       "current_digikala_price": null,
-      "market_avg_price": 12200000,
+      "market_avg_price": 13500000,
       "top5_status": "lower_than_top_1",
       "top3_status": "lower_than_top_1",
       "top5_badge": "⚠️ اخطار: ارزان‌تر از رتبه ۱ (سود سوخته)",
       "top3_badge": "⚠️ اخطار: ارزان‌تر از رتبه ۱ (سود سوخته)",
-      "top5_rank_label": "-2,580,000 ت از کف ترب (-21.1%)",
-      "top3_rank_label": "-2,580,000 ت از کف ترب (-21.1%)",
-      "top5_explanation": "قیمت رویال 2,580,000 تومان از کف ترب ارزان‌تر است (کاهش بی‌دلیل سود).",
-      "top3_explanation": "قیمت رویال 2,580,000 تومان از کف ترب ارزان‌تر است (کاهش بی‌دلیل سود).",
+      "top5_rank_label": "-3,880,000 ت از کف ترب (-28.7%)",
+      "top3_rank_label": "-3,880,000 ت از کف ترب (-28.7%)",
+      "top5_explanation": "قیمت رویال 3,880,000 تومان از کف ترب ارزان‌تر است (کاهش بی‌دلیل سود).",
+      "top3_explanation": "قیمت رویال 3,880,000 تومان از کف ترب ارزان‌تر است (کاهش بی‌دلیل سود).",
       "is_alert": true,
       "alert_level": "warning",
-      "diff_from_target": -2580000,
+      "diff_from_target": -3880000,
       "royaldigi_url": "https://royaldigi.ir/product/irancell-tf-i60-h1/",
       "torob_url": "https://torob.com/p/f4835856-fdae-4194-b4b4-125dfd7634c1/%D9%85%D9%88%D8%AF%D9%85-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%D8%B3%D9%84-%D9%85%D8%AF%D9%84-tf-i60-h1/",
       "digikala_url": "https://www.digikala.com/product/dkp-1496655",
       "notes": "همه باز هستن باید تست شوند",
       "item_val_royal": 57720000,
-      "item_val_market": 73200000,
+      "item_val_market": 81000000,
       "sparkline": [
         9620000,
         9620000,
@@ -936,7 +936,7 @@
         9620000,
         9620000
       ],
-      "last_checked": "2026-11-28T15:51:40.701321+00:00"
+      "last_checked": "2026-11-29T15:53:51.805269+00:00"
     },
     {
       "id": "royal_9",
@@ -957,8 +957,8 @@
       "torob_1": 10200000,
       "torob_2": 10487000,
       "torob_3": 10500000,
-      "torob_4": 10500000,
-      "torob_5": 10550000,
+      "torob_4": 10550000,
+      "torob_5": 10599000,
       "torob_price": 10200000,
       "initial_torob_price": 8900000,
       "current_torob_price": 10200000,
@@ -970,13 +970,13 @@
       "top3_status": "higher_than_top_5",
       "top5_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
       "top3_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
-      "top5_rank_label": "+1,029,700 ت از رتبه 5 ترب (+9.8%)",
-      "top3_rank_label": "+1,029,700 ت از رتبه 5 ترب (+9.8%)",
-      "top5_explanation": "قیمت رویال 1,029,700 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
-      "top3_explanation": "قیمت رویال 1,029,700 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top5_rank_label": "+980,700 ت از رتبه 5 ترب (+9.3%)",
+      "top3_rank_label": "+980,700 ت از رتبه 5 ترب (+9.3%)",
+      "top5_explanation": "قیمت رویال 980,700 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top3_explanation": "قیمت رویال 980,700 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
       "is_alert": true,
       "alert_level": "danger",
-      "diff_from_target": 1029700,
+      "diff_from_target": 980700,
       "royaldigi_url": "https://royaldigi.ir/product/irancell-tf-i60-s1/",
       "torob_url": "https://torob.com/p/3f4bb37d-893b-4742-9309-51abed232a46/%D9%85%D9%88%D8%AF%D9%85-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%D8%B3%D9%84-%D9%85%D8%AF%D9%84-tf-i60-s1/",
       "digikala_url": "https://www.digikala.com/product/dkp-6221928/",
@@ -990,7 +990,7 @@
         11579700,
         11579700
       ],
-      "last_checked": "2026-11-28T15:52:01.801873+00:00"
+      "last_checked": "2026-11-29T15:54:12.357823+00:00"
     },
     {
       "id": "royal_27",
@@ -1044,7 +1044,7 @@
         3866000,
         3866000
       ],
-      "last_checked": "2026-11-28T15:52:22.629098+00:00"
+      "last_checked": "2026-11-29T15:54:31.752748+00:00"
     },
     {
       "id": "royal_24",
@@ -1098,7 +1098,7 @@
         8195000,
         8195000
       ],
-      "last_checked": "2026-11-28T15:52:44.265364+00:00"
+      "last_checked": "2026-11-29T15:54:53.763129+00:00"
     },
     {
       "id": "royal_31",
@@ -1152,7 +1152,7 @@
         16159000,
         16159000
       ],
-      "last_checked": "2026-11-28T15:53:03.636317+00:00"
+      "last_checked": "2026-11-29T15:55:11.266554+00:00"
     },
     {
       "id": "royal_28",
@@ -1170,26 +1170,26 @@
       "initial_royaldigi_price": 21750000,
       "current_royaldigi_price": 8292900,
       "suggested_price": 16200000,
-      "torob_1": 7350000,
-      "torob_2": 8090000,
-      "torob_3": 8150000,
-      "torob_4": 8285000,
+      "torob_1": 8100000,
+      "torob_2": 8285000,
+      "torob_3": 8399000,
+      "torob_4": 8500000,
       "torob_5": 8800000,
-      "torob_price": 7350000,
+      "torob_price": 8100000,
       "initial_torob_price": 7800000,
-      "current_torob_price": 7350000,
+      "current_torob_price": 8100000,
       "digikala_price": 6902400,
       "initial_digikala_price": 6902400,
       "current_digikala_price": 6902400,
-      "market_avg_price": 7126200,
+      "market_avg_price": 7501200,
       "top5_status": "in_top_5",
       "top3_status": "in_top_5",
-      "top5_badge": "✓ رتبه ۵ ترب (مجاز)",
-      "top3_badge": "✓ رتبه ۵ ترب (مجاز)",
-      "top5_rank_label": "رتبه ۵ ترب (مجاز)",
-      "top3_rank_label": "رتبه ۵ ترب (مجاز)",
-      "top5_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۵ ترب (مجاز)).",
-      "top3_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۵ ترب (مجاز)).",
+      "top5_badge": "✓ رتبه ۳ ترب (رقابتی)",
+      "top3_badge": "✓ رتبه ۳ ترب (رقابتی)",
+      "top5_rank_label": "رتبه ۳ ترب (رقابتی)",
+      "top3_rank_label": "رتبه ۳ ترب (رقابتی)",
+      "top5_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۳ ترب (رقابتی)).",
+      "top3_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۳ ترب (رقابتی)).",
       "is_alert": false,
       "alert_level": "success",
       "diff_from_target": 0,
@@ -1198,7 +1198,7 @@
       "digikala_url": "https://www.digikala.com/product/dkp-21326057/",
       "notes": "میگن نزتک خودش گارانتی 18 ماهه هایپرسل داره  حتی اونی که بازه",
       "item_val_royal": 41464500,
-      "item_val_market": 35631000,
+      "item_val_market": 37506000,
       "sparkline": [
         8292900,
         8292900,
@@ -1206,7 +1206,7 @@
         8292900,
         8292900
       ],
-      "last_checked": "2026-11-28T15:53:24.153714+00:00"
+      "last_checked": "2026-11-29T15:55:32.258027+00:00"
     },
     {
       "id": "royal_22",
@@ -1225,10 +1225,10 @@
       "current_royaldigi_price": 7260000,
       "suggested_price": 5670000,
       "torob_1": 4500000,
-      "torob_2": 6300000,
-      "torob_3": 6845000,
-      "torob_4": 7200000,
-      "torob_5": 7700000,
+      "torob_2": 6845000,
+      "torob_3": 7700000,
+      "torob_4": 8000000,
+      "torob_5": 8100000,
       "torob_price": 4500000,
       "initial_torob_price": 5616000,
       "current_torob_price": 4500000,
@@ -1238,12 +1238,12 @@
       "market_avg_price": 5784500,
       "top5_status": "in_top_5",
       "top3_status": "in_top_5",
-      "top5_badge": "✓ رتبه ۵ ترب (مجاز)",
-      "top3_badge": "✓ رتبه ۵ ترب (مجاز)",
-      "top5_rank_label": "رتبه ۵ ترب (مجاز)",
-      "top3_rank_label": "رتبه ۵ ترب (مجاز)",
-      "top5_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۵ ترب (مجاز)).",
-      "top3_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۵ ترب (مجاز)).",
+      "top5_badge": "✓ رتبه ۳ ترب (رقابتی)",
+      "top3_badge": "✓ رتبه ۳ ترب (رقابتی)",
+      "top5_rank_label": "رتبه ۳ ترب (رقابتی)",
+      "top3_rank_label": "رتبه ۳ ترب (رقابتی)",
+      "top5_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۳ ترب (رقابتی)).",
+      "top3_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۳ ترب (رقابتی)).",
       "is_alert": false,
       "alert_level": "success",
       "diff_from_target": 0,
@@ -1260,7 +1260,7 @@
         7260000,
         7260000
       ],
-      "last_checked": "2026-11-28T15:53:42.037019+00:00"
+      "last_checked": "2026-11-29T15:55:52.536673+00:00"
     },
     {
       "id": "royal_38",
@@ -1280,8 +1280,8 @@
       "suggested_price": 6990000,
       "torob_1": 7000000,
       "torob_2": 7790000,
-      "torob_3": 7790000,
-      "torob_4": 7900000,
+      "torob_3": 7900000,
+      "torob_4": 8500000,
       "torob_5": 8500000,
       "torob_price": 7000000,
       "initial_torob_price": 6500000,
@@ -1308,13 +1308,13 @@
       "item_val_royal": 0,
       "item_val_market": 48975000,
       "sparkline": [
-        9545000,
         9785000,
         9785000,
         9785000,
+        9795000,
         9795000
       ],
-      "last_checked": "2026-11-28T15:54:03.124660+00:00"
+      "last_checked": "2026-11-29T15:56:17.282861+00:00"
     },
     {
       "id": "royal_42",
@@ -1362,13 +1362,13 @@
       "item_val_royal": 0,
       "item_val_market": 33975000,
       "sparkline": [
-        6650000,
+        6795000,
         6795000,
         6795000,
         6795000,
         6795000
       ],
-      "last_checked": "2026-11-28T15:54:21.595365+00:00"
+      "last_checked": "2026-11-29T15:56:37.053013+00:00"
     },
     {
       "id": "royal_14",
@@ -1422,7 +1422,7 @@
         16650000,
         16650000
       ],
-      "last_checked": "2026-11-28T15:54:30.691069+00:00"
+      "last_checked": "2026-11-29T15:56:45.615639+00:00"
     },
     {
       "id": "royal_39",
@@ -1476,7 +1476,7 @@
         9500000,
         9500000
       ],
-      "last_checked": "2026-11-28T15:54:38.595651+00:00"
+      "last_checked": "2026-11-29T15:56:54.404008+00:00"
     },
     {
       "id": "royal_25",
@@ -1530,7 +1530,7 @@
         7078500,
         7078500
       ],
-      "last_checked": "2026-11-28T15:54:56.169321+00:00"
+      "last_checked": "2026-11-29T15:57:11.594047+00:00"
     },
     {
       "id": "royal_44",
@@ -1584,7 +1584,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T15:55:20.760193+00:00"
+      "last_checked": "2026-11-29T15:57:30.229318+00:00"
     },
     {
       "id": "royal_43",
@@ -1638,7 +1638,7 @@
         21200000,
         21200000
       ],
-      "last_checked": "2026-11-28T15:55:29.280220+00:00"
+      "last_checked": "2026-11-29T15:57:39.707066+00:00"
     },
     {
       "id": "royal_36",
@@ -1689,10 +1689,10 @@
         15995000,
         15995000,
         15995000,
-        15995000,
+        16495000,
         16495000
       ],
-      "last_checked": "2026-11-28T15:55:49.449222+00:00"
+      "last_checked": "2026-11-29T15:58:02.371887+00:00"
     },
     {
       "id": "royal_52",
@@ -1711,8 +1711,8 @@
       "current_royaldigi_price": 8305000,
       "suggested_price": 9650000,
       "torob_1": 6999000,
-      "torob_2": 7999000,
-      "torob_3": 8000000,
+      "torob_2": 8000000,
+      "torob_3": 8299000,
       "torob_4": 8305000,
       "torob_5": 8800000,
       "torob_price": 6999000,
@@ -1746,7 +1746,7 @@
         8305000,
         8305000
       ],
-      "last_checked": "2026-11-28T15:56:11.751502+00:00"
+      "last_checked": "2026-11-29T15:58:20.917933+00:00"
     },
     {
       "id": "royal_60",
@@ -1766,7 +1766,7 @@
       "suggested_price": 7040000,
       "torob_1": 13000000,
       "torob_2": 13489000,
-      "torob_3": null,
+      "torob_3": 13489000,
       "torob_4": null,
       "torob_5": null,
       "torob_price": 13000000,
@@ -1800,7 +1800,7 @@
         10050000,
         10050000
       ],
-      "last_checked": "2026-11-28T15:56:36.813398+00:00"
+      "last_checked": "2026-11-29T15:58:39.922621+00:00"
     },
     {
       "id": "royal_67",
@@ -1854,7 +1854,7 @@
         2500000,
         2500000
       ],
-      "last_checked": "2026-11-28T15:56:46.018329+00:00"
+      "last_checked": "2026-11-29T15:58:50.219518+00:00"
     },
     {
       "id": "royal_49",
@@ -1873,10 +1873,10 @@
       "current_royaldigi_price": 9000000,
       "suggested_price": 6970000,
       "torob_1": 8249000,
-      "torob_2": 9000000,
+      "torob_2": 8809524,
       "torob_3": 9000000,
       "torob_4": 9000000,
-      "torob_5": 9200000,
+      "torob_5": 9146000,
       "torob_price": 8249000,
       "initial_torob_price": 6500000,
       "current_torob_price": 8249000,
@@ -1886,12 +1886,12 @@
       "market_avg_price": 7699500,
       "top5_status": "in_top_5",
       "top3_status": "in_top_5",
-      "top5_badge": "✓ رتبه ۲ ترب (ایده‌آل)",
-      "top3_badge": "✓ رتبه ۲ ترب (ایده‌آل)",
-      "top5_rank_label": "رتبه ۲ ترب (ایده‌آل)",
-      "top3_rank_label": "رتبه ۲ ترب (ایده‌آل)",
-      "top5_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۲ ترب (ایده‌آل)).",
-      "top3_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۲ ترب (ایده‌آل)).",
+      "top5_badge": "✓ رتبه ۳ ترب (رقابتی)",
+      "top3_badge": "✓ رتبه ۳ ترب (رقابتی)",
+      "top5_rank_label": "رتبه ۳ ترب (رقابتی)",
+      "top3_rank_label": "رتبه ۳ ترب (رقابتی)",
+      "top5_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۳ ترب (رقابتی)).",
+      "top3_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۳ ترب (رقابتی)).",
       "is_alert": false,
       "alert_level": "success",
       "diff_from_target": 0,
@@ -1908,7 +1908,7 @@
         9000000,
         9000000
       ],
-      "last_checked": "2026-11-28T15:56:50.458530+00:00"
+      "last_checked": "2026-11-29T15:58:54.111278+00:00"
     },
     {
       "id": "royal_51",
@@ -1927,10 +1927,10 @@
       "current_royaldigi_price": 9000000,
       "suggested_price": 6970000,
       "torob_1": 8249000,
-      "torob_2": 9000000,
+      "torob_2": 8809524,
       "torob_3": 9000000,
       "torob_4": 9000000,
-      "torob_5": 9200000,
+      "torob_5": 9146000,
       "torob_price": 8249000,
       "initial_torob_price": 6500000,
       "current_torob_price": 8249000,
@@ -1940,12 +1940,12 @@
       "market_avg_price": 7699500,
       "top5_status": "in_top_5",
       "top3_status": "in_top_5",
-      "top5_badge": "✓ رتبه ۲ ترب (ایده‌آل)",
-      "top3_badge": "✓ رتبه ۲ ترب (ایده‌آل)",
-      "top5_rank_label": "رتبه ۲ ترب (ایده‌آل)",
-      "top3_rank_label": "رتبه ۲ ترب (ایده‌آل)",
-      "top5_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۲ ترب (ایده‌آل)).",
-      "top3_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۲ ترب (ایده‌آل)).",
+      "top5_badge": "✓ رتبه ۳ ترب (رقابتی)",
+      "top3_badge": "✓ رتبه ۳ ترب (رقابتی)",
+      "top5_rank_label": "رتبه ۳ ترب (رقابتی)",
+      "top3_rank_label": "رتبه ۳ ترب (رقابتی)",
+      "top5_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۳ ترب (رقابتی)).",
+      "top3_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۳ ترب (رقابتی)).",
       "is_alert": false,
       "alert_level": "success",
       "diff_from_target": 0,
@@ -1962,7 +1962,7 @@
         9000000,
         9000000
       ],
-      "last_checked": "2026-11-28T15:57:13.146252+00:00"
+      "last_checked": "2026-11-29T15:59:15.833212+00:00"
     },
     {
       "id": "royal_41",
@@ -1980,35 +1980,35 @@
       "initial_royaldigi_price": 17730000,
       "current_royaldigi_price": 23534500,
       "suggested_price": 12540000,
-      "torob_1": 14500000,
-      "torob_2": 15000000,
-      "torob_3": 16900000,
-      "torob_4": 18400000,
-      "torob_5": 18498000,
-      "torob_price": 14500000,
+      "torob_1": 14487000,
+      "torob_2": 14500000,
+      "torob_3": 15000000,
+      "torob_4": 16900000,
+      "torob_5": 18400000,
+      "torob_price": 14487000,
       "initial_torob_price": 11880000,
-      "current_torob_price": 14500000,
+      "current_torob_price": 14487000,
       "digikala_price": null,
       "initial_digikala_price": null,
       "current_digikala_price": null,
-      "market_avg_price": 14500000,
+      "market_avg_price": 14487000,
       "top5_status": "higher_than_top_5",
       "top3_status": "higher_than_top_5",
       "top5_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
       "top3_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
-      "top5_rank_label": "+5,036,500 ت از رتبه 5 ترب (+27.2%)",
-      "top3_rank_label": "+5,036,500 ت از رتبه 5 ترب (+27.2%)",
-      "top5_explanation": "قیمت رویال 5,036,500 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
-      "top3_explanation": "قیمت رویال 5,036,500 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top5_rank_label": "+5,134,500 ت از رتبه 5 ترب (+27.9%)",
+      "top3_rank_label": "+5,134,500 ت از رتبه 5 ترب (+27.9%)",
+      "top5_explanation": "قیمت رویال 5,134,500 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top3_explanation": "قیمت رویال 5,134,500 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
       "is_alert": true,
       "alert_level": "danger",
-      "diff_from_target": 5036500,
+      "diff_from_target": 5134500,
       "royaldigi_url": "https://royaldigi.ir/product/irancell-tf-i60-g1/",
       "torob_url": "https://torob.com/p/2d337c2d-ba7b-456f-b5e3-963b1f3101e8/",
       "digikala_url": "https://www.digikala.com/product/dkp-7902235/",
       "notes": "باید تست شوند ، جعبه سفید | یکی اوکیه برای فروش گذاشته شده بوده اونی که پلمپ نیست",
       "item_val_royal": 47069000,
-      "item_val_market": 29000000,
+      "item_val_market": 28974000,
       "sparkline": [
         23534500,
         23534500,
@@ -2016,7 +2016,7 @@
         23534500,
         23534500
       ],
-      "last_checked": "2026-11-28T15:57:33.575851+00:00"
+      "last_checked": "2026-11-29T15:59:37.426262+00:00"
     },
     {
       "id": "royal_5",
@@ -2034,35 +2034,35 @@
       "initial_royaldigi_price": 4640000,
       "current_royaldigi_price": 7150000,
       "suggested_price": 3970000,
-      "torob_1": 5472000,
-      "torob_2": 5699000,
-      "torob_3": 5800000,
-      "torob_4": 5899700,
-      "torob_5": 5900000,
-      "torob_price": 5472000,
+      "torob_1": 4599936,
+      "torob_2": 5472000,
+      "torob_3": 5699000,
+      "torob_4": 5800000,
+      "torob_5": 5899700,
+      "torob_price": 4599936,
       "initial_torob_price": 3900000,
-      "current_torob_price": 5472000,
+      "current_torob_price": 4599936,
       "digikala_price": 4250000,
       "initial_digikala_price": 4250000,
       "current_digikala_price": 4250000,
-      "market_avg_price": 4861000,
+      "market_avg_price": 4424968,
       "top5_status": "higher_than_top_5",
       "top3_status": "higher_than_top_5",
       "top5_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
       "top3_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
-      "top5_rank_label": "+1,250,000 ت از رتبه 5 ترب (+21.2%)",
-      "top3_rank_label": "+1,250,000 ت از رتبه 5 ترب (+21.2%)",
-      "top5_explanation": "قیمت رویال 1,250,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
-      "top3_explanation": "قیمت رویال 1,250,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top5_rank_label": "+1,250,300 ت از رتبه 5 ترب (+21.2%)",
+      "top3_rank_label": "+1,250,300 ت از رتبه 5 ترب (+21.2%)",
+      "top5_explanation": "قیمت رویال 1,250,300 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top3_explanation": "قیمت رویال 1,250,300 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
       "is_alert": true,
       "alert_level": "danger",
-      "diff_from_target": 1250000,
+      "diff_from_target": 1250300,
       "royaldigi_url": "https://royaldigi.ir/product/d-link-dsl-124/",
       "torob_url": "https://torob.com/p/601c1bf7-868c-4efe-afd1-f4b867c16624/",
       "digikala_url": "https://www.digikala.com/product/dkp-2550885/",
       "notes": "دوتا باز شده یکی در حد نو یکی نو بقیه همه پلمپ بدون گارانتی  و ده تا اضافه شد که یکی باز شده ولی نو هست بقیه همه نو و پلمپ",
       "item_val_royal": 107250000,
-      "item_val_market": 72915000,
+      "item_val_market": 66374520,
       "sparkline": [
         7150000,
         7150000,
@@ -2070,7 +2070,7 @@
         7150000,
         7150000
       ],
-      "last_checked": "2026-11-28T15:57:50.587032+00:00"
+      "last_checked": "2026-11-29T15:59:57.225886+00:00"
     },
     {
       "id": "royal_15",
@@ -2124,7 +2124,7 @@
         13800000,
         13800000
       ],
-      "last_checked": "2026-11-28T15:58:09.163364+00:00"
+      "last_checked": "2026-11-29T16:00:16.182341+00:00"
     },
     {
       "id": "royal_64",
@@ -2142,18 +2142,18 @@
       "initial_royaldigi_price": null,
       "current_royaldigi_price": null,
       "suggested_price": 13570000,
-      "torob_1": 12000000,
+      "torob_1": 10000000,
       "torob_2": 13500000,
       "torob_3": null,
       "torob_4": null,
       "torob_5": null,
-      "torob_price": 12000000,
+      "torob_price": 10000000,
       "initial_torob_price": 12000000,
-      "current_torob_price": 12000000,
+      "current_torob_price": 10000000,
       "digikala_price": null,
       "initial_digikala_price": null,
       "current_digikala_price": null,
-      "market_avg_price": 12000000,
+      "market_avg_price": 10000000,
       "top5_status": "no_royal",
       "top3_status": "no_royal",
       "top5_badge": "ناموجود در رویال",
@@ -2170,15 +2170,15 @@
       "digikala_url": "https://www.digikala.com/product/dkp-10332854/",
       "notes": "بدون گارانتی کارکرده  ، دوتا افتضاح یکی در حد نو",
       "item_val_royal": 0,
-      "item_val_market": 36000000,
+      "item_val_market": 30000000,
       "sparkline": [
         10000000,
         10000000,
         10000000,
-        10000000,
-        12000000
+        12000000,
+        10000000
       ],
-      "last_checked": "2026-11-28T15:58:16.895255+00:00"
+      "last_checked": "2026-11-29T16:00:24.873203+00:00"
     },
     {
       "id": "royal_61",
@@ -2232,7 +2232,7 @@
         5000000,
         5000000
       ],
-      "last_checked": "2026-11-28T15:58:37.770906+00:00"
+      "last_checked": "2026-11-29T16:00:45.140446+00:00"
     },
     {
       "id": "royal_59",
@@ -2254,7 +2254,7 @@
       "torob_2": 8000000,
       "torob_3": 8000000,
       "torob_4": 9900000,
-      "torob_5": 11979100,
+      "torob_5": 10990000,
       "torob_price": 7900000,
       "initial_torob_price": 6980000,
       "current_torob_price": 7900000,
@@ -2286,7 +2286,7 @@
         7900000,
         7900000
       ],
-      "last_checked": "2026-11-28T15:58:45.556939+00:00"
+      "last_checked": "2026-11-29T16:00:53.713344+00:00"
     },
     {
       "id": "royal_56",
@@ -2340,7 +2340,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T15:59:05.239433+00:00"
+      "last_checked": "2026-11-29T16:01:12.689586+00:00"
     },
     {
       "id": "royal_77",
@@ -2394,7 +2394,7 @@
         8635000,
         8635000
       ],
-      "last_checked": "2026-11-28T15:59:25.764795+00:00"
+      "last_checked": "2026-11-29T16:01:32.667952+00:00"
     },
     {
       "id": "royal_32",
@@ -2412,35 +2412,35 @@
       "initial_royaldigi_price": 4800000,
       "current_royaldigi_price": 4800000,
       "suggested_price": 4790000,
-      "torob_1": 3258010,
-      "torob_2": 3300000,
-      "torob_3": 3970000,
-      "torob_4": 4300000,
-      "torob_5": 4400000,
-      "torob_price": 3258010,
+      "torob_1": 4400000,
+      "torob_2": 4600000,
+      "torob_3": 4800000,
+      "torob_4": null,
+      "torob_5": null,
+      "torob_price": 4400000,
       "initial_torob_price": 4400000,
-      "current_torob_price": 3258010,
+      "current_torob_price": 4400000,
       "digikala_price": 4630000,
       "initial_digikala_price": 4630000,
       "current_digikala_price": 4630000,
-      "market_avg_price": 3944005,
-      "top5_status": "higher_than_top_5",
-      "top3_status": "higher_than_top_5",
-      "top5_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
-      "top3_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
-      "top5_rank_label": "+400,000 ت از رتبه 5 ترب (+9.1%)",
-      "top3_rank_label": "+400,000 ت از رتبه 5 ترب (+9.1%)",
-      "top5_explanation": "قیمت رویال 400,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
-      "top3_explanation": "قیمت رویال 400,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
-      "is_alert": true,
-      "alert_level": "danger",
-      "diff_from_target": 400000,
+      "market_avg_price": 4515000,
+      "top5_status": "in_top_5",
+      "top3_status": "in_top_5",
+      "top5_badge": "✓ رتبه ۳ ترب (رقابتی)",
+      "top3_badge": "✓ رتبه ۳ ترب (رقابتی)",
+      "top5_rank_label": "رتبه ۳ ترب (رقابتی)",
+      "top3_rank_label": "رتبه ۳ ترب (رقابتی)",
+      "top5_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۳ ترب (رقابتی)).",
+      "top3_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۳ ترب (رقابتی)).",
+      "is_alert": false,
+      "alert_level": "success",
+      "diff_from_target": 0,
       "royaldigi_url": null,
       "torob_url": "https://torob.com/search/?query=TL-WR941HP&_search_landing=header",
       "digikala_url": "https://www.digikala.com/product/dkp-168793/",
       "notes": "یدونه گارانتی داره یکی نداره | اصلاح شود | نو هست گارانتی درسا  باید  این تغییر کنه hex lite mikrotik عکس گرفته شده",
       "item_val_royal": 9600000,
-      "item_val_market": 7888010,
+      "item_val_market": 9030000,
       "sparkline": [
         4800000,
         4800000,
@@ -2448,7 +2448,7 @@
         4800000,
         4800000
       ],
-      "last_checked": "2026-11-28T15:59:46.710001+00:00"
+      "last_checked": "2026-11-29T16:01:51.000430+00:00"
     },
     {
       "id": "royal_21",
@@ -2502,7 +2502,7 @@
         7260000,
         7260000
       ],
-      "last_checked": "2026-11-28T16:00:01.983938+00:00"
+      "last_checked": "2026-11-29T16:02:08.752268+00:00"
     },
     {
       "id": "royal_76",
@@ -2556,7 +2556,7 @@
         15675000,
         15675000
       ],
-      "last_checked": "2026-11-28T16:00:26.122108+00:00"
+      "last_checked": "2026-11-29T16:02:30.323106+00:00"
     },
     {
       "id": "royal_68",
@@ -2610,7 +2610,7 @@
         5115000,
         5115000
       ],
-      "last_checked": "2026-11-28T16:00:46.348499+00:00"
+      "last_checked": "2026-11-29T16:02:53.259703+00:00"
     },
     {
       "id": "royal_82",
@@ -2664,7 +2664,7 @@
         9861500,
         9861500
       ],
-      "last_checked": "2026-11-28T16:01:05.982046+00:00"
+      "last_checked": "2026-11-29T16:03:15.540994+00:00"
     },
     {
       "id": "royal_40",
@@ -2718,7 +2718,7 @@
         23534500,
         23534500
       ],
-      "last_checked": "2026-11-28T16:01:33.498783+00:00"
+      "last_checked": "2026-11-29T16:03:39.211359+00:00"
     },
     {
       "id": "royal_88",
@@ -2772,7 +2772,7 @@
         22953700,
         22953700
       ],
-      "last_checked": "2026-11-28T16:01:56.842691+00:00"
+      "last_checked": "2026-11-29T16:04:03.826867+00:00"
     },
     {
       "id": "royal_62",
@@ -2826,7 +2826,7 @@
         15620000,
         15620000
       ],
-      "last_checked": "2026-11-28T16:02:25.673708+00:00"
+      "last_checked": "2026-11-29T16:04:27.337034+00:00"
     },
     {
       "id": "royal_85",
@@ -2880,7 +2880,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:02:47.925636+00:00"
+      "last_checked": "2026-11-29T16:04:49.206474+00:00"
     },
     {
       "id": "royal_46",
@@ -2934,7 +2934,7 @@
         15950000,
         15950000
       ],
-      "last_checked": "2026-11-28T16:03:08.024747+00:00"
+      "last_checked": "2026-11-29T16:05:10.962434+00:00"
     },
     {
       "id": "royal_87",
@@ -2988,7 +2988,7 @@
         9890000,
         9890000
       ],
-      "last_checked": "2026-11-28T16:03:25.787346+00:00"
+      "last_checked": "2026-11-29T16:05:31.197001+00:00"
     },
     {
       "id": "royal_80",
@@ -3042,7 +3042,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:03:47.277149+00:00"
+      "last_checked": "2026-11-29T16:05:53.286605+00:00"
     },
     {
       "id": "royal_81",
@@ -3096,7 +3096,7 @@
         4500000,
         4500000
       ],
-      "last_checked": "2026-11-28T16:03:49.882002+00:00"
+      "last_checked": "2026-11-29T16:05:56.139636+00:00"
     },
     {
       "id": "royal_73",
@@ -3145,12 +3145,12 @@
       "item_val_market": 12675000,
       "sparkline": [
         8787500,
-        8787500,
         6337500,
         8787500,
+        6337500,
         6337500
       ],
-      "last_checked": "2026-11-28T16:04:05.781501+00:00"
+      "last_checked": "2026-11-29T16:06:15.234111+00:00"
     },
     {
       "id": "royal_34",
@@ -3199,12 +3199,12 @@
       "item_val_market": 12920000,
       "sparkline": [
         5700000,
-        5700000,
         6460000,
         5700000,
+        6460000,
         6460000
       ],
-      "last_checked": "2026-11-28T16:04:29.938032+00:00"
+      "last_checked": "2026-11-29T16:06:37.343927+00:00"
     },
     {
       "id": "royal_71",
@@ -3253,12 +3253,12 @@
       "item_val_market": 17000000,
       "sparkline": [
         14000000,
-        14000000,
         8500000,
         14000000,
+        8500000,
         8500000
       ],
-      "last_checked": "2026-11-28T16:04:52.180492+00:00"
+      "last_checked": "2026-11-29T16:07:01.415007+00:00"
     },
     {
       "id": "royal_55",
@@ -3312,7 +3312,7 @@
         5440000,
         5440000
       ],
-      "last_checked": "2026-11-28T16:05:15.934348+00:00"
+      "last_checked": "2026-11-29T16:07:26.541181+00:00"
     },
     {
       "id": "royal_75",
@@ -3361,12 +3361,12 @@
       "item_val_market": 29575000,
       "sparkline": [
         14037500,
-        14037500,
         14787500,
         14037500,
+        14787500,
         14787500
       ],
-      "last_checked": "2026-11-28T16:05:37.598958+00:00"
+      "last_checked": "2026-11-29T16:07:48.784932+00:00"
     },
     {
       "id": "royal_26",
@@ -3420,7 +3420,7 @@
         7078500,
         7078500
       ],
-      "last_checked": "2026-11-28T16:05:57.978653+00:00"
+      "last_checked": "2026-11-29T16:08:14.145930+00:00"
     },
     {
       "id": "royal_86",
@@ -3474,7 +3474,7 @@
         2300000,
         2300000
       ],
-      "last_checked": "2026-11-28T16:06:19.041560+00:00"
+      "last_checked": "2026-11-29T16:08:38.378303+00:00"
     },
     {
       "id": "royal_37",
@@ -3528,7 +3528,7 @@
         15259500,
         15259500
       ],
-      "last_checked": "2026-11-28T16:06:39.307685+00:00"
+      "last_checked": "2026-11-29T16:09:01.481479+00:00"
     },
     {
       "id": "royal_74",
@@ -3576,13 +3576,13 @@
       "item_val_royal": 0,
       "item_val_market": 7960000,
       "sparkline": [
-        6488000,
         3980000,
         3980000,
         5998000,
+        3980000,
         3980000
       ],
-      "last_checked": "2026-11-28T16:06:47.298046+00:00"
+      "last_checked": "2026-11-29T16:09:10.753850+00:00"
     },
     {
       "id": "royal_79",
@@ -3632,11 +3632,11 @@
       "sparkline": [
         3743430,
         3743430,
-        3743430,
         4133430,
+        3743430,
         3743430
       ],
-      "last_checked": "2026-11-28T16:07:08.515926+00:00"
+      "last_checked": "2026-11-29T16:09:37.308633+00:00"
     },
     {
       "id": "royal_89",
@@ -3690,7 +3690,7 @@
         10000000,
         10000000
       ],
-      "last_checked": "2026-11-28T16:07:31.453209+00:00"
+      "last_checked": "2026-11-29T16:10:00.553216+00:00"
     },
     {
       "id": "royal_58",
@@ -3744,7 +3744,7 @@
         12705000,
         12705000
       ],
-      "last_checked": "2026-11-28T16:07:53.149491+00:00"
+      "last_checked": "2026-11-29T16:10:21.704665+00:00"
     },
     {
       "id": "royal_72",
@@ -3794,11 +3794,11 @@
       "sparkline": [
         6388950,
         6388950,
-        6388950,
         11438950,
+        6388950,
         6388950
       ],
-      "last_checked": "2026-11-28T16:08:13.722122+00:00"
+      "last_checked": "2026-11-29T16:10:42.507230+00:00"
     },
     {
       "id": "royal_78",
@@ -3848,11 +3848,11 @@
       "sparkline": [
         11000000,
         11000000,
-        11000000,
         13388000,
+        11000000,
         11000000
       ],
-      "last_checked": "2026-11-28T16:08:38.453274+00:00"
+      "last_checked": "2026-11-29T16:11:06.023741+00:00"
     },
     {
       "id": "royal_66",
@@ -3906,7 +3906,7 @@
         4946700,
         4946700
       ],
-      "last_checked": "2026-11-28T16:09:01.675958+00:00"
+      "last_checked": "2026-11-29T16:11:25.935483+00:00"
     },
     {
       "id": "royal_98",
@@ -3960,7 +3960,7 @@
         6028000,
         6028000
       ],
-      "last_checked": "2026-11-28T16:09:21.038098+00:00"
+      "last_checked": "2026-11-29T16:11:49.731065+00:00"
     },
     {
       "id": "royal_91",
@@ -4014,7 +4014,7 @@
         25795000,
         25795000
       ],
-      "last_checked": "2026-11-28T16:09:44.343575+00:00"
+      "last_checked": "2026-11-29T16:12:14.545979+00:00"
     },
     {
       "id": "royal_90",
@@ -4068,7 +4068,7 @@
         36135000,
         36135000
       ],
-      "last_checked": "2026-11-28T16:09:56.868555+00:00"
+      "last_checked": "2026-11-29T16:12:27.826754+00:00"
     },
     {
       "id": "royal_124",
@@ -4122,7 +4122,7 @@
         14487000,
         14487000
       ],
-      "last_checked": "2026-11-28T16:10:16.442927+00:00"
+      "last_checked": "2026-11-29T16:12:40.939581+00:00"
     },
     {
       "id": "royal_94",
@@ -4176,7 +4176,7 @@
         13200000,
         13200000
       ],
-      "last_checked": "2026-11-28T16:10:45.733744+00:00"
+      "last_checked": "2026-11-29T16:13:04.824205+00:00"
     },
     {
       "id": "royal_69",
@@ -4230,7 +4230,7 @@
         6875000,
         6875000
       ],
-      "last_checked": "2026-11-28T16:11:07.839497+00:00"
+      "last_checked": "2026-11-29T16:13:28.507854+00:00"
     },
     {
       "id": "royal_102",
@@ -4284,7 +4284,7 @@
         16879500,
         16879500
       ],
-      "last_checked": "2026-11-28T16:11:28.743615+00:00"
+      "last_checked": "2026-11-29T16:13:51.624693+00:00"
     },
     {
       "id": "royal_105",
@@ -4338,7 +4338,7 @@
         8908900,
         8908900
       ],
-      "last_checked": "2026-11-28T16:11:50.577767+00:00"
+      "last_checked": "2026-11-29T16:14:13.347361+00:00"
     },
     {
       "id": "royal_97",
@@ -4392,7 +4392,7 @@
         7799000,
         7799000
       ],
-      "last_checked": "2026-11-28T16:12:10.658253+00:00"
+      "last_checked": "2026-11-29T16:14:41.647739+00:00"
     },
     {
       "id": "royal_131",
@@ -4446,7 +4446,7 @@
         28237000,
         28237000
       ],
-      "last_checked": "2026-11-28T16:12:32.305337+00:00"
+      "last_checked": "2026-11-29T16:15:04.972969+00:00"
     },
     {
       "id": "royal_92",
@@ -4500,7 +4500,7 @@
         3212000,
         3212000
       ],
-      "last_checked": "2026-11-28T16:12:58.573765+00:00"
+      "last_checked": "2026-11-29T16:15:28.559932+00:00"
     },
     {
       "id": "royal_125",
@@ -4554,7 +4554,7 @@
         7678000,
         7678000
       ],
-      "last_checked": "2026-11-28T16:13:10.051755+00:00"
+      "last_checked": "2026-11-29T16:15:41.405820+00:00"
     },
     {
       "id": "royal_117",
@@ -4604,11 +4604,11 @@
       "sparkline": [
         1000000,
         1000000,
-        1000000,
         4000000,
+        1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:13:34.364679+00:00"
+      "last_checked": "2026-11-29T16:16:03.484205+00:00"
     },
     {
       "id": "royal_113",
@@ -4662,7 +4662,7 @@
         6765000,
         6765000
       ],
-      "last_checked": "2026-11-28T16:13:54.862752+00:00"
+      "last_checked": "2026-11-29T16:16:27.549277+00:00"
     },
     {
       "id": "royal_126",
@@ -4716,7 +4716,7 @@
         7040000,
         7040000
       ],
-      "last_checked": "2026-11-28T16:14:17.989972+00:00"
+      "last_checked": "2026-11-29T16:16:54.903514+00:00"
     },
     {
       "id": "royal_48",
@@ -4770,7 +4770,7 @@
         9000000,
         9000000
       ],
-      "last_checked": "2026-11-28T16:14:40.868321+00:00"
+      "last_checked": "2026-11-29T16:17:16.915032+00:00"
     },
     {
       "id": "royal_50",
@@ -4824,7 +4824,7 @@
         9000000,
         9000000
       ],
-      "last_checked": "2026-11-28T16:15:02.987587+00:00"
+      "last_checked": "2026-11-29T16:17:40.342627+00:00"
     },
     {
       "id": "royal_54",
@@ -4878,7 +4878,7 @@
         5440000,
         5440000
       ],
-      "last_checked": "2026-11-28T16:15:24.870711+00:00"
+      "last_checked": "2026-11-29T16:18:06.229984+00:00"
     },
     {
       "id": "royal_83",
@@ -4932,7 +4932,7 @@
         4400000,
         4400000
       ],
-      "last_checked": "2026-11-28T16:15:47.696504+00:00"
+      "last_checked": "2026-11-29T16:18:27.981797+00:00"
     },
     {
       "id": "royal_96",
@@ -4986,7 +4986,7 @@
         8789000,
         8789000
       ],
-      "last_checked": "2026-11-28T16:16:11.618579+00:00"
+      "last_checked": "2026-11-29T16:18:52.584688+00:00"
     },
     {
       "id": "royal_132",
@@ -5040,7 +5040,7 @@
         5888500,
         5888500
       ],
-      "last_checked": "2026-11-28T16:16:35.839321+00:00"
+      "last_checked": "2026-11-29T16:19:13.647837+00:00"
     },
     {
       "id": "royal_109",
@@ -5094,7 +5094,7 @@
         28920000,
         28920000
       ],
-      "last_checked": "2026-11-28T16:16:57.476509+00:00"
+      "last_checked": "2026-11-29T16:19:34.535116+00:00"
     },
     {
       "id": "royal_121",
@@ -5148,7 +5148,7 @@
         5850000,
         5850000
       ],
-      "last_checked": "2026-11-28T16:17:20.559888+00:00"
+      "last_checked": "2026-11-29T16:20:00.915706+00:00"
     },
     {
       "id": "royal_57",
@@ -5202,7 +5202,7 @@
         12705000,
         12705000
       ],
-      "last_checked": "2026-11-28T16:17:40.685397+00:00"
+      "last_checked": "2026-11-29T16:20:25.506063+00:00"
     },
     {
       "id": "royal_45",
@@ -5256,7 +5256,7 @@
         15950000,
         15950000
       ],
-      "last_checked": "2026-11-28T16:18:03.779094+00:00"
+      "last_checked": "2026-11-29T16:20:49.236537+00:00"
     },
     {
       "id": "royal_65",
@@ -5310,7 +5310,7 @@
         4946700,
         4946700
       ],
-      "last_checked": "2026-11-28T16:18:26.085445+00:00"
+      "last_checked": "2026-11-29T16:21:13.428416+00:00"
     },
     {
       "id": "royal_130",
@@ -5364,7 +5364,7 @@
         3580000,
         3580000
       ],
-      "last_checked": "2026-11-28T16:18:47.061243+00:00"
+      "last_checked": "2026-11-29T16:21:38.570007+00:00"
     },
     {
       "id": "royal_33",
@@ -5418,7 +5418,7 @@
         3050000,
         3050000
       ],
-      "last_checked": "2026-11-28T16:19:09.675367+00:00"
+      "last_checked": "2026-11-29T16:22:02.322221+00:00"
     },
     {
       "id": "royal_133",
@@ -5472,7 +5472,7 @@
         36135000,
         36135000
       ],
-      "last_checked": "2026-11-28T16:19:22.533441+00:00"
+      "last_checked": "2026-11-29T16:22:15.628724+00:00"
     },
     {
       "id": "royal_17",
@@ -5526,7 +5526,7 @@
         15814700,
         15814700
       ],
-      "last_checked": "2026-11-28T16:19:36.047378+00:00"
+      "last_checked": "2026-11-29T16:22:29.124941+00:00"
     },
     {
       "id": "royal_70",
@@ -5580,7 +5580,7 @@
         6875000,
         6875000
       ],
-      "last_checked": "2026-11-28T16:19:55.682316+00:00"
+      "last_checked": "2026-11-29T16:22:53.346337+00:00"
     },
     {
       "id": "royal_93",
@@ -5634,7 +5634,7 @@
         4650000,
         4650000
       ],
-      "last_checked": "2026-11-28T16:20:16.832539+00:00"
+      "last_checked": "2026-11-29T16:23:15.504444+00:00"
     },
     {
       "id": "royal_100",
@@ -5688,7 +5688,7 @@
         9200000,
         9200000
       ],
-      "last_checked": "2026-11-28T16:20:38.849213+00:00"
+      "last_checked": "2026-11-29T16:23:37.143396+00:00"
     },
     {
       "id": "royal_114",
@@ -5742,7 +5742,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:21:00.326036+00:00"
+      "last_checked": "2026-11-29T16:24:01.820535+00:00"
     },
     {
       "id": "royal_120",
@@ -5796,7 +5796,7 @@
         12275000,
         12275000
       ],
-      "last_checked": "2026-11-28T16:21:21.636976+00:00"
+      "last_checked": "2026-11-29T16:24:26.247659+00:00"
     },
     {
       "id": "royal_129",
@@ -5850,7 +5850,7 @@
         2250000,
         2250000
       ],
-      "last_checked": "2026-11-28T16:21:43.503690+00:00"
+      "last_checked": "2026-11-29T16:24:49.005973+00:00"
     },
     {
       "id": "royal_95",
@@ -5904,7 +5904,7 @@
         3580000,
         3580000
       ],
-      "last_checked": "2026-11-28T16:21:59.571450+00:00"
+      "last_checked": "2026-11-29T16:25:06.868152+00:00"
     },
     {
       "id": "royal_101",
@@ -5958,7 +5958,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:22:22.131763+00:00"
+      "last_checked": "2026-11-29T16:25:31.647166+00:00"
     },
     {
       "id": "royal_127",
@@ -6012,7 +6012,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:22:45.089116+00:00"
+      "last_checked": "2026-11-29T16:25:55.830835+00:00"
     },
     {
       "id": "royal_110",
@@ -6066,7 +6066,7 @@
         6900000,
         6900000
       ],
-      "last_checked": "2026-11-28T16:23:04.736302+00:00"
+      "last_checked": "2026-11-29T16:26:17.569538+00:00"
     },
     {
       "id": "royal_128",
@@ -6120,7 +6120,7 @@
         10000000,
         10000000
       ],
-      "last_checked": "2026-11-28T16:23:23.614005+00:00"
+      "last_checked": "2026-11-29T16:26:39.268041+00:00"
     },
     {
       "id": "royal_111",
@@ -6174,7 +6174,7 @@
         8900000,
         8900000
       ],
-      "last_checked": "2026-11-28T16:23:43.470616+00:00"
+      "last_checked": "2026-11-29T16:27:03.404824+00:00"
     },
     {
       "id": "royal_84",
@@ -6228,7 +6228,7 @@
         4400000,
         4400000
       ],
-      "last_checked": "2026-11-28T16:24:04.293778+00:00"
+      "last_checked": "2026-11-29T16:27:25.958987+00:00"
     },
     {
       "id": "royal_112",
@@ -6282,7 +6282,7 @@
         4400000,
         4400000
       ],
-      "last_checked": "2026-11-28T16:24:27.295887+00:00"
+      "last_checked": "2026-11-29T16:27:51.696209+00:00"
     },
     {
       "id": "royal_106",
@@ -6336,7 +6336,7 @@
         5248000,
         5248000
       ],
-      "last_checked": "2026-11-28T16:24:50.644427+00:00"
+      "last_checked": "2026-11-29T16:28:18.661048+00:00"
     },
     {
       "id": "royal_63",
@@ -6390,7 +6390,7 @@
         15620000,
         15620000
       ],
-      "last_checked": "2026-11-28T16:25:12.861125+00:00"
+      "last_checked": "2026-11-29T16:28:45.373514+00:00"
     },
     {
       "id": "royal_122",
@@ -6438,13 +6438,13 @@
       "item_val_royal": 0,
       "item_val_market": 5950000,
       "sparkline": [
-        8112500,
+        5950000,
         5950000,
         5950000,
         5950000,
         5950000
       ],
-      "last_checked": "2026-11-28T16:25:33.030485+00:00"
+      "last_checked": "2026-11-29T16:29:08.044292+00:00"
     },
     {
       "id": "royal_116",
@@ -6498,7 +6498,7 @@
         8350000,
         8350000
       ],
-      "last_checked": "2026-11-28T16:25:57.153561+00:00"
+      "last_checked": "2026-11-29T16:29:34.009452+00:00"
     },
     {
       "id": "royal_35",
@@ -6552,7 +6552,7 @@
         15150000,
         15150000
       ],
-      "last_checked": "2026-11-28T16:26:08.993230+00:00"
+      "last_checked": "2026-11-29T16:29:47.211635+00:00"
     },
     {
       "id": "royal_115",
@@ -6606,7 +6606,7 @@
         13850000,
         13850000
       ],
-      "last_checked": "2026-11-28T16:26:30.092318+00:00"
+      "last_checked": "2026-11-29T16:30:10.286353+00:00"
     },
     {
       "id": "royal_53",
@@ -6660,7 +6660,7 @@
         8305000,
         8305000
       ],
-      "last_checked": "2026-11-28T16:26:42.619753+00:00"
+      "last_checked": "2026-11-29T16:30:28.138628+00:00"
     },
     {
       "id": "royal_123",
@@ -6714,7 +6714,7 @@
         13000000,
         13000000
       ],
-      "last_checked": "2026-11-28T16:27:05.563301+00:00"
+      "last_checked": "2026-11-29T16:30:55.872607+00:00"
     },
     {
       "id": "royal_103",
@@ -6768,7 +6768,7 @@
         15150000,
         15150000
       ],
-      "last_checked": "2026-11-28T16:27:26.064468+00:00"
+      "last_checked": "2026-11-29T16:31:19.362694+00:00"
     },
     {
       "id": "royal_107",
@@ -6822,7 +6822,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:27:48.232541+00:00"
+      "last_checked": "2026-11-29T16:31:41.379298+00:00"
     },
     {
       "id": "royal_47",
@@ -6876,7 +6876,7 @@
         15950000,
         15950000
       ],
-      "last_checked": "2026-11-28T16:28:09.365445+00:00"
+      "last_checked": "2026-11-29T16:32:05.016657+00:00"
     },
     {
       "id": "royal_108",
@@ -6930,7 +6930,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:28:32.768221+00:00"
+      "last_checked": "2026-11-29T16:32:30.017244+00:00"
     },
     {
       "id": "royal_118",
@@ -6984,7 +6984,7 @@
         6690000,
         6690000
       ],
-      "last_checked": "2026-11-28T16:28:54.391985+00:00"
+      "last_checked": "2026-11-29T16:32:53.964321+00:00"
     },
     {
       "id": "royal_119",
@@ -7038,7 +7038,7 @@
         9000000,
         9000000
       ],
-      "last_checked": "2026-11-28T16:29:18.304185+00:00"
+      "last_checked": "2026-11-29T16:33:17.013010+00:00"
     },
     {
       "id": "royal_99",
@@ -7092,7 +7092,7 @@
         9945000,
         9945000
       ],
-      "last_checked": "2026-11-28T16:29:39.269906+00:00"
+      "last_checked": "2026-11-29T16:33:41.417649+00:00"
     },
     {
       "id": "royal_29",
@@ -7146,7 +7146,7 @@
         8292900,
         8292900
       ],
-      "last_checked": "2026-11-28T16:29:58.444588+00:00"
+      "last_checked": "2026-11-29T16:34:04.854783+00:00"
     },
     {
       "id": "royal_104",
@@ -7200,7 +7200,7 @@
         19000000,
         19000000
       ],
-      "last_checked": "2026-11-28T16:30:20.669305+00:00"
+      "last_checked": "2026-11-29T16:34:29.301325+00:00"
     },
     {
       "id": "royal_134",
@@ -7254,7 +7254,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:30:39.380302+00:00"
+      "last_checked": "2026-11-29T16:34:53.029850+00:00"
     },
     {
       "id": "royal_135",
@@ -7308,7 +7308,7 @@
         5280800,
         5280800
       ],
-      "last_checked": "2026-11-28T16:30:51.927883+00:00"
+      "last_checked": "2026-11-29T16:35:06.507586+00:00"
     },
     {
       "id": "royal_136",
@@ -7362,7 +7362,7 @@
         6500000,
         6500000
       ],
-      "last_checked": "2026-11-28T16:31:02.928135+00:00"
+      "last_checked": "2026-11-29T16:35:18.529176+00:00"
     },
     {
       "id": "royal_137",
@@ -7410,13 +7410,13 @@
       "item_val_royal": 0,
       "item_val_market": 0,
       "sparkline": [
-        10175000,
         9250000,
         9250000,
         10100000,
+        9250000,
         9250000
       ],
-      "last_checked": "2026-11-28T16:31:15.394340+00:00"
+      "last_checked": "2026-11-29T16:35:30.847198+00:00"
     },
     {
       "id": "royal_138",
@@ -7470,7 +7470,7 @@
         12000000,
         12000000
       ],
-      "last_checked": "2026-11-28T16:31:27.387631+00:00"
+      "last_checked": "2026-11-29T16:35:41.799604+00:00"
     },
     {
       "id": "royal_139",
@@ -7524,7 +7524,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:31:39.052549+00:00"
+      "last_checked": "2026-11-29T16:35:54.546710+00:00"
     },
     {
       "id": "royal_140",
@@ -7578,7 +7578,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:31:43.189401+00:00"
+      "last_checked": "2026-11-29T16:35:58.078046+00:00"
     },
     {
       "id": "royal_141",
@@ -7632,7 +7632,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:31:54.577271+00:00"
+      "last_checked": "2026-11-29T16:36:11.552620+00:00"
     },
     {
       "id": "royal_142",
@@ -7686,7 +7686,7 @@
         3000000,
         3000000
       ],
-      "last_checked": "2026-11-28T16:32:06.083632+00:00"
+      "last_checked": "2026-11-29T16:36:23.899013+00:00"
     },
     {
       "id": "royal_143",
@@ -7740,7 +7740,7 @@
         3050000,
         3050000
       ],
-      "last_checked": "2026-11-28T16:32:19.340182+00:00"
+      "last_checked": "2026-11-29T16:36:37.501703+00:00"
     },
     {
       "id": "royal_144",
@@ -7794,7 +7794,7 @@
         9350000,
         9350000
       ],
-      "last_checked": "2026-11-28T16:32:30.957039+00:00"
+      "last_checked": "2026-11-29T16:36:49.235376+00:00"
     },
     {
       "id": "royal_145",
@@ -7848,7 +7848,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:32:37.437064+00:00"
+      "last_checked": "2026-11-29T16:36:59.454368+00:00"
     },
     {
       "id": "royal_146",
@@ -7902,7 +7902,7 @@
         1344500,
         1344500
       ],
-      "last_checked": "2026-11-28T16:32:45.795939+00:00"
+      "last_checked": "2026-11-29T16:37:09.514034+00:00"
     },
     {
       "id": "royal_147",
@@ -7956,7 +7956,7 @@
         2350000,
         2350000
       ],
-      "last_checked": "2026-11-28T16:32:57.349770+00:00"
+      "last_checked": "2026-11-29T16:37:22.884721+00:00"
     },
     {
       "id": "royal_148",
@@ -8010,7 +8010,7 @@
         5708500,
         5708500
       ],
-      "last_checked": "2026-11-28T16:33:05.396416+00:00"
+      "last_checked": "2026-11-29T16:37:31.176656+00:00"
     },
     {
       "id": "royal_149",
@@ -8064,7 +8064,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:33:18.663271+00:00"
+      "last_checked": "2026-11-29T16:37:44.212585+00:00"
     },
     {
       "id": "royal_150",
@@ -8118,7 +8118,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:33:27.724307+00:00"
+      "last_checked": "2026-11-29T16:37:52.419020+00:00"
     },
     {
       "id": "royal_151",
@@ -8172,7 +8172,7 @@
         5950000,
         5950000
       ],
-      "last_checked": "2026-11-28T16:33:39.543928+00:00"
+      "last_checked": "2026-11-29T16:38:05.652454+00:00"
     },
     {
       "id": "royal_152",
@@ -8226,7 +8226,7 @@
         6312500,
         6312500
       ],
-      "last_checked": "2026-11-28T16:33:50.951144+00:00"
+      "last_checked": "2026-11-29T16:38:19.882990+00:00"
     },
     {
       "id": "royal_153",
@@ -8280,7 +8280,7 @@
         28493600,
         28493600
       ],
-      "last_checked": "2026-11-28T16:34:03.453147+00:00"
+      "last_checked": "2026-11-29T16:38:32.216423+00:00"
     },
     {
       "id": "royal_157",
@@ -8334,7 +8334,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:34:15.649362+00:00"
+      "last_checked": "2026-11-29T16:38:44.484108+00:00"
     },
     {
       "id": "royal_167",
@@ -8388,7 +8388,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:34:27.896822+00:00"
+      "last_checked": "2026-11-29T16:38:57.444935+00:00"
     },
     {
       "id": "royal_210",
@@ -8442,7 +8442,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:34:38.849134+00:00"
+      "last_checked": "2026-11-29T16:39:09.254217+00:00"
     },
     {
       "id": "royal_185",
@@ -8496,7 +8496,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:34:50.264954+00:00"
+      "last_checked": "2026-11-29T16:39:22.580782+00:00"
     },
     {
       "id": "royal_211",
@@ -8550,7 +8550,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:35:02.120108+00:00"
+      "last_checked": "2026-11-29T16:39:34.417822+00:00"
     },
     {
       "id": "royal_155",
@@ -8604,7 +8604,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:35:13.536149+00:00"
+      "last_checked": "2026-11-29T16:39:46.259450+00:00"
     },
     {
       "id": "royal_183",
@@ -8658,7 +8658,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:35:24.310614+00:00"
+      "last_checked": "2026-11-29T16:39:58.019689+00:00"
     },
     {
       "id": "royal_198",
@@ -8712,7 +8712,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:35:35.498826+00:00"
+      "last_checked": "2026-11-29T16:40:11.063978+00:00"
     },
     {
       "id": "royal_175",
@@ -8766,7 +8766,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:35:47.131116+00:00"
+      "last_checked": "2026-11-29T16:40:25.897940+00:00"
     },
     {
       "id": "royal_204",
@@ -8820,7 +8820,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:35:57.559424+00:00"
+      "last_checked": "2026-11-29T16:40:38.710991+00:00"
     },
     {
       "id": "royal_186",
@@ -8874,7 +8874,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:36:07.349831+00:00"
+      "last_checked": "2026-11-29T16:40:47.890130+00:00"
     },
     {
       "id": "royal_201",
@@ -8928,7 +8928,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:36:18.132132+00:00"
+      "last_checked": "2026-11-29T16:41:00.217338+00:00"
     },
     {
       "id": "royal_195",
@@ -8982,7 +8982,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-11-28T16:36:29.475207+00:00"
+      "last_checked": "2026-11-29T16:41:13.832824+00:00"
     }
   ]
 }
