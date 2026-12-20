@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated_iso": "2026-12-19T13:29:22.741435+00:00",
-    "last_updated_fa": "28 آذر 1405 - 13:29",
+    "last_updated_iso": "2026-12-20T13:29:56.383919+00:00",
+    "last_updated_fa": "29 آذر 1405 - 13:29",
     "schedule_info": "آپدیت خودکار روزانه ساعت ۱۰:۰۰ صبح (تهران)",
     "total_products": 166,
     "in_top_5_count": 17,
@@ -16,8 +16,8 @@
     "stock_count": 77,
     "total_inventory_quantity": 670,
     "total_inventory_royal_value": 5912745000,
-    "total_inventory_market_value": 6433681985,
-    "duration_seconds": 2935.6
+    "total_inventory_market_value": 6432918335,
+    "duration_seconds": 2614.0
   },
   "items": [
     {
@@ -66,13 +66,13 @@
       "item_val_royal": 2141320000,
       "item_val_market": 2028520000,
       "sparkline": [
-        12331000,
+        11390000,
         11390000,
         11390000,
         11390000,
         11390000
       ],
-      "last_checked": "2026-12-19T12:40:27.155147+00:00"
+      "last_checked": "2026-12-20T12:46:22.360296+00:00"
     },
     {
       "id": "royal_2",
@@ -91,8 +91,8 @@
       "current_royaldigi_price": 20430000,
       "suggested_price": 15240000,
       "torob_1": 17990000,
-      "torob_2": 19899000,
-      "torob_3": 19987800,
+      "torob_2": 19300000,
+      "torob_3": 19899000,
       "torob_4": 19999000,
       "torob_5": 20000000,
       "torob_price": 17990000,
@@ -120,13 +120,13 @@
       "item_val_royal": 1287090000,
       "item_val_market": 1038870000,
       "sparkline": [
-        24514600,
+        20430000,
         20430000,
         20430000,
         20430000,
         20430000
       ],
-      "last_checked": "2026-12-19T12:40:47.180658+00:00"
+      "last_checked": "2026-12-20T12:46:40.955722+00:00"
     },
     {
       "id": "royal_3",
@@ -148,7 +148,7 @@
       "torob_2": 14990000,
       "torob_3": 14990000,
       "torob_4": 14990000,
-      "torob_5": 15191000,
+      "torob_5": 14990000,
       "torob_price": 14890000,
       "initial_torob_price": 12899000,
       "current_torob_price": 14890000,
@@ -160,13 +160,13 @@
       "top3_status": "higher_than_top_5",
       "top5_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
       "top3_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
-      "top5_rank_label": "+1,559,000 ت از رتبه 5 ترب (+10.3%)",
-      "top3_rank_label": "+1,559,000 ت از رتبه 5 ترب (+10.3%)",
-      "top5_explanation": "قیمت رویال 1,559,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
-      "top3_explanation": "قیمت رویال 1,559,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top5_rank_label": "+1,760,000 ت از رتبه 5 ترب (+11.7%)",
+      "top3_rank_label": "+1,760,000 ت از رتبه 5 ترب (+11.7%)",
+      "top5_explanation": "قیمت رویال 1,760,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top3_explanation": "قیمت رویال 1,760,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
       "is_alert": true,
       "alert_level": "danger",
-      "diff_from_target": 1559000,
+      "diff_from_target": 1760000,
       "royaldigi_url": "https://royaldigi.ir/product/netbox-shine-s/",
       "torob_url": "https://torob.com/p/fb69686b-6788-4506-8f5b-a0b471c1a74e/",
       "digikala_url": "https://www.digikala.com/product/dkp-12443084/",
@@ -174,13 +174,13 @@
       "item_val_royal": 502500000,
       "item_val_market": 418200000,
       "sparkline": [
-        19892400,
+        16750000,
         16750000,
         16750000,
         16750000,
         16750000
       ],
-      "last_checked": "2026-12-19T12:41:04.527069+00:00"
+      "last_checked": "2026-12-20T12:46:55.071886+00:00"
     },
     {
       "id": "royal_6",
@@ -199,9 +199,9 @@
       "current_royaldigi_price": 6150000,
       "suggested_price": 4900000,
       "torob_1": 5690000,
-      "torob_2": 6919000,
-      "torob_3": 6920000,
-      "torob_4": 6950000,
+      "torob_2": 6920000,
+      "torob_3": 6950000,
+      "torob_4": 7000000,
       "torob_5": 7000000,
       "torob_price": 5690000,
       "initial_torob_price": 4500000,
@@ -228,13 +228,13 @@
       "item_val_royal": 104550000,
       "item_val_market": 97580000,
       "sparkline": [
-        7148900,
+        6150000,
         6150000,
         6150000,
         6150000,
         6150000
       ],
-      "last_checked": "2026-12-19T12:41:25.008742+00:00"
+      "last_checked": "2026-12-20T12:47:12.218304+00:00"
     },
     {
       "id": "royal_7",
@@ -282,13 +282,13 @@
       "item_val_royal": 111010000,
       "item_val_market": 136511785,
       "sparkline": [
-        8789000,
+        6530000,
         6530000,
         6530000,
         6530000,
         6530000
       ],
-      "last_checked": "2026-12-19T12:41:44.020693+00:00"
+      "last_checked": "2026-12-20T12:47:33.841208+00:00"
     },
     {
       "id": "royal_4",
@@ -308,9 +308,9 @@
       "suggested_price": 3970000,
       "torob_1": 4599936,
       "torob_2": 6000000,
-      "torob_3": 6450000,
-      "torob_4": 6650000,
-      "torob_5": 6700000,
+      "torob_3": 6650000,
+      "torob_4": 6700000,
+      "torob_5": 6800000,
       "torob_price": 4599936,
       "initial_torob_price": 3900000,
       "current_torob_price": 4599936,
@@ -336,13 +336,13 @@
       "item_val_royal": 69600000,
       "item_val_market": 66374520,
       "sparkline": [
-        7150000,
+        4640000,
         4640000,
         4640000,
         4640000,
         4640000
       ],
-      "last_checked": "2026-12-19T12:42:05.893561+00:00"
+      "last_checked": "2026-12-20T12:47:48.413406+00:00"
     },
     {
       "id": "royal_10",
@@ -390,13 +390,13 @@
       "item_val_royal": 0,
       "item_val_market": 0,
       "sparkline": [
-        1760000,
+        1000000,
         1000000,
         1000000,
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T12:42:24.549256+00:00"
+      "last_checked": "2026-12-20T12:48:07.062881+00:00"
     },
     {
       "id": "royal_12",
@@ -418,7 +418,7 @@
       "torob_2": 117800,
       "torob_3": 132250,
       "torob_4": 144380,
-      "torob_5": 153919,
+      "torob_5": 154073,
       "torob_price": 95000,
       "initial_torob_price": null,
       "current_torob_price": 95000,
@@ -450,7 +450,7 @@
         100000,
         100000
       ],
-      "last_checked": "2026-12-19T12:42:42.209018+00:00"
+      "last_checked": "2026-12-20T12:48:26.730620+00:00"
     },
     {
       "id": "royal_8",
@@ -498,13 +498,13 @@
       "item_val_royal": 97980000,
       "item_val_market": 91500000,
       "sparkline": [
-        11579700,
+        9798000,
         9798000,
         9798000,
         9798000,
         9798000
       ],
-      "last_checked": "2026-12-19T12:42:58.309624+00:00"
+      "last_checked": "2026-12-20T12:48:42.015499+00:00"
     },
     {
       "id": "royal_11",
@@ -552,13 +552,13 @@
       "item_val_royal": 15520000,
       "item_val_market": 15820000,
       "sparkline": [
-        9559000,
+        7760000,
         7760000,
         7760000,
         7760000,
         7760000
       ],
-      "last_checked": "2026-12-19T12:43:16.775036+00:00"
+      "last_checked": "2026-12-20T12:48:57.507948+00:00"
     },
     {
       "id": "royal_13",
@@ -576,18 +576,18 @@
       "initial_royaldigi_price": null,
       "current_royaldigi_price": null,
       "suggested_price": 7310000,
-      "torob_1": 5400000,
+      "torob_1": 5399000,
       "torob_2": 5500000,
-      "torob_3": 5600000,
-      "torob_4": 5750000,
-      "torob_5": 5800000,
-      "torob_price": 5400000,
+      "torob_3": 5575000,
+      "torob_4": 5600000,
+      "torob_5": 5750000,
+      "torob_price": 5399000,
       "initial_torob_price": 7265700,
-      "current_torob_price": 5400000,
+      "current_torob_price": 5399000,
       "digikala_price": null,
       "initial_digikala_price": null,
       "current_digikala_price": null,
-      "market_avg_price": 5400000,
+      "market_avg_price": 5399000,
       "top5_status": "no_royal",
       "top3_status": "no_royal",
       "top5_badge": "ناموجود در رویال",
@@ -604,15 +604,15 @@
       "digikala_url": "https://www.digikala.com/product/dkp-14549673/%D9%85%D9%88%D8%AF%D9%85-%D9%82%D8%A7%D8%A8%D9%84-%D8%AD%D9%85%D9%84-%D8%A2%D9%84%DA%A9%D8%A7%D8%AA%D9%84-%D9%85%D8%AF%D9%84-bt70-%D8%A8%D8%A7-%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-45g-cat7-%D8%B3%D8%B1%D8%B9%D8%AA-%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF-%D8%AA%D8%A7-300mbps-%D9%88-%D8%A2%D9%BE%D9%84%D9%88%D8%AF-%D8%AA%D8%A7-100mbps-%D9%88%D8%A7%DB%8C%D9%81%D8%A7%DB%8C-%D8%AF%D9%88-%D8%A8%D8%A7%D9%86%D8%AF%D9%87-24ghz-%D9%88-5ghz-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1%D8%AF-80211abgnac-%D8%B4%D8%A7%D8%B1%DA%98%D8%AF%D9%87%DB%8C-%D8%A8%D8%A7%D8%AA%D8%B1%DB%8C-%D8%AA%D8%A7-8-%D8%B3%D8%A7%D8%B9%D8%AA-%D9%88-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-%D9%87%D9%85%D8%B2%D9%85%D8%A7%D9%86-20-%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1/",
       "notes": "همه کار کرده سالم بدون گارانتی",
       "item_val_royal": 0,
-      "item_val_market": 54000000,
+      "item_val_market": 53990000,
       "sparkline": [
-        4950000,
         5399000,
         5399000,
         5399000,
-        5400000
+        5400000,
+        5399000
       ],
-      "last_checked": "2026-12-19T12:43:32.991260+00:00"
+      "last_checked": "2026-12-20T12:49:12.805063+00:00"
     },
     {
       "id": "royal_19",
@@ -631,10 +631,10 @@
       "current_royaldigi_price": 10200000,
       "suggested_price": 10180000,
       "torob_1": 14500000,
-      "torob_2": 14500000,
-      "torob_3": 15500000,
-      "torob_4": 16200000,
-      "torob_5": 19050000,
+      "torob_2": 15500000,
+      "torob_3": 16200000,
+      "torob_4": 19050000,
+      "torob_5": null,
       "torob_price": 14500000,
       "initial_torob_price": 9100000,
       "current_torob_price": 14500000,
@@ -666,7 +666,7 @@
         10200000,
         10200000
       ],
-      "last_checked": "2026-12-19T12:43:51.558449+00:00"
+      "last_checked": "2026-12-20T12:49:29.920062+00:00"
     },
     {
       "id": "royal_18",
@@ -684,18 +684,18 @@
       "initial_royaldigi_price": null,
       "current_royaldigi_price": null,
       "suggested_price": 12880000,
-      "torob_1": 1000000,
-      "torob_2": 3000000,
-      "torob_3": 3000000,
-      "torob_4": 3000000,
-      "torob_5": 5780000,
-      "torob_price": 1000000,
+      "torob_1": 2000000,
+      "torob_2": 5780000,
+      "torob_3": 6600000,
+      "torob_4": 9900000,
+      "torob_5": 10000000,
+      "torob_price": 2000000,
       "initial_torob_price": 11480000,
-      "current_torob_price": 1000000,
+      "current_torob_price": 2000000,
       "digikala_price": 19000000,
       "initial_digikala_price": 19000000,
       "current_digikala_price": 19000000,
-      "market_avg_price": 10000000,
+      "market_avg_price": 10500000,
       "top5_status": "no_royal",
       "top3_status": "no_royal",
       "top5_badge": "ناموجود در رویال",
@@ -712,15 +712,15 @@
       "digikala_url": "https://www.digikala.com/product/dkp-14876965/%D9%85%D9%88%D8%AF%D9%85-5g-%D8%B1%D9%88%D9%85%DB%8C%D8%B2%DB%8C-zlt-x28-%D8%A8%D8%A7-%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-%D9%87%D9%85%D9%87-%D8%B3%DB%8C%D9%85%DA%A9%D8%A7%D8%B1%D8%AA%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%DB%8C%D9%81%D8%A7%DB%8C-6-%D8%B3%D8%B1%D8%B9%D8%AA-%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF-4-%DA%AF%DB%8C%DA%AF%D8%A7%D8%A8%DB%8C%D8%AA-%D8%A8%D8%B1-%D8%AB%D8%A7%D9%86%DB%8C%D9%87-%D9%82%D8%A7%D8%A8%D9%84%DB%8C%D8%AA-%D8%AA%D8%AC%D9%85%DB%8C%D8%B9-%D8%A8%D8%A7%D9%86%D8%AF-%D9%BE%D9%86%D9%84-%D8%B3%D9%88%D9%BE%D8%B1-%D8%A7%D8%AF%D9%85%DB%8C%D9%86-%D8%AF%D8%A7%D8%A6%D9%85%DB%8C-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-usb-type-c-%D9%88-lan/",
       "notes": "همه سالم کابل شارژر و اینا ندارن ، توی فاکتور 11 تا بود باید 3 تاشو حذف کنن",
       "item_val_royal": 0,
-      "item_val_market": 80000000,
+      "item_val_market": 84000000,
       "sparkline": [
-        19850000,
         10450000,
         10000000,
         9970000,
-        10000000
+        10000000,
+        10500000
       ],
-      "last_checked": "2026-12-19T12:43:56.326693+00:00"
+      "last_checked": "2026-12-20T12:49:34.944244+00:00"
     },
     {
       "id": "royal_23",
@@ -768,13 +768,13 @@
       "item_val_royal": 39650000,
       "item_val_market": 40900000,
       "sparkline": [
-        8798900,
+        7930000,
         7930000,
         7930000,
         7930000,
         7930000
       ],
-      "last_checked": "2026-12-19T12:44:14.649063+00:00"
+      "last_checked": "2026-12-20T12:49:52.306137+00:00"
     },
     {
       "id": "royal_20",
@@ -792,18 +792,18 @@
       "initial_royaldigi_price": null,
       "current_royaldigi_price": null,
       "suggested_price": 4240000,
-      "torob_1": 5350000,
+      "torob_1": 5349000,
       "torob_2": 5350000,
-      "torob_3": 5490000,
-      "torob_4": 5498700,
-      "torob_5": 5500000,
-      "torob_price": 5350000,
+      "torob_3": 5475000,
+      "torob_4": 5490000,
+      "torob_5": 5498700,
+      "torob_price": 5349000,
       "initial_torob_price": 4195000,
-      "current_torob_price": 5350000,
+      "current_torob_price": 5349000,
       "digikala_price": 4900000,
       "initial_digikala_price": 4900000,
       "current_digikala_price": 4900000,
-      "market_avg_price": 5125000,
+      "market_avg_price": 5124500,
       "top5_status": "no_royal",
       "top3_status": "no_royal",
       "top5_badge": "ناموجود در رویال",
@@ -820,15 +820,15 @@
       "digikala_url": "https://www.digikala.com/product/dkp-7659320/",
       "notes": "همه باز شده کار کرده",
       "item_val_royal": 0,
-      "item_val_market": 35875000,
+      "item_val_market": 35871500,
       "sparkline": [
-        4620000,
         4890000,
         4910000,
         5125000,
-        5125000
+        5125000,
+        5124500
       ],
-      "last_checked": "2026-12-19T12:44:35.708246+00:00"
+      "last_checked": "2026-12-20T12:50:07.340018+00:00"
     },
     {
       "id": "royal_16",
@@ -876,13 +876,13 @@
       "item_val_royal": 72360000,
       "item_val_market": 90000000,
       "sparkline": [
-        15814700,
+        12060000,
         12060000,
         12060000,
         12060000,
         12060000
       ],
-      "last_checked": "2026-12-19T12:44:53.050688+00:00"
+      "last_checked": "2026-12-20T12:50:24.506816+00:00"
     },
     {
       "id": "royal_30",
@@ -901,10 +901,10 @@
       "current_royaldigi_price": null,
       "suggested_price": 11000000,
       "torob_1": 17800000,
-      "torob_2": 19800000,
+      "torob_2": 19500000,
       "torob_3": 23000000,
       "torob_4": 24990000,
-      "torob_5": 34500000,
+      "torob_5": 26000000,
       "torob_price": 17800000,
       "initial_torob_price": 9250000,
       "current_torob_price": 17800000,
@@ -930,13 +930,13 @@
       "item_val_royal": 0,
       "item_val_market": 106800000,
       "sparkline": [
-        9620000,
+        17800000,
         17800000,
         17800000,
         17800000,
         17800000
       ],
-      "last_checked": "2026-12-19T12:45:10.907418+00:00"
+      "last_checked": "2026-12-20T12:50:42.078148+00:00"
     },
     {
       "id": "royal_9",
@@ -984,13 +984,13 @@
       "item_val_royal": 97980000,
       "item_val_market": 91500000,
       "sparkline": [
-        11579700,
+        9798000,
         9798000,
         9798000,
         9798000,
         9798000
       ],
-      "last_checked": "2026-12-19T12:45:29.280771+00:00"
+      "last_checked": "2026-12-20T12:50:57.069778+00:00"
     },
     {
       "id": "royal_27",
@@ -1038,13 +1038,13 @@
       "item_val_royal": 0,
       "item_val_market": 33990000,
       "sparkline": [
-        3866000,
+        5665000,
         5665000,
         5665000,
         5665000,
         5665000
       ],
-      "last_checked": "2026-12-19T12:45:47.233872+00:00"
+      "last_checked": "2026-12-20T12:51:13.458100+00:00"
     },
     {
       "id": "royal_24",
@@ -1092,13 +1092,13 @@
       "item_val_royal": 38200000,
       "item_val_market": 39550000,
       "sparkline": [
-        8195000,
+        7640000,
         7640000,
         7640000,
         7640000,
         7640000
       ],
-      "last_checked": "2026-12-19T12:46:07.383903+00:00"
+      "last_checked": "2026-12-20T12:51:31.687289+00:00"
     },
     {
       "id": "royal_31",
@@ -1146,13 +1146,13 @@
       "item_val_royal": 92950000,
       "item_val_market": 74725000,
       "sparkline": [
-        16159000,
+        18590000,
         18590000,
         18590000,
         18590000,
         18590000
       ],
-      "last_checked": "2026-12-19T12:46:25.871330+00:00"
+      "last_checked": "2026-12-20T12:51:48.296068+00:00"
     },
     {
       "id": "royal_28",
@@ -1200,13 +1200,13 @@
       "item_val_royal": 108750000,
       "item_val_market": 37506000,
       "sparkline": [
-        8292900,
+        21750000,
         21750000,
         21750000,
         21750000,
         21750000
       ],
-      "last_checked": "2026-12-19T12:46:43.324606+00:00"
+      "last_checked": "2026-12-20T12:52:04.996358+00:00"
     },
     {
       "id": "royal_22",
@@ -1254,13 +1254,13 @@
       "item_val_royal": 0,
       "item_val_market": 28922500,
       "sparkline": [
-        7260000,
+        5784500,
         5784500,
         5784500,
         5784500,
         5784500
       ],
-      "last_checked": "2026-12-19T12:47:01.982826+00:00"
+      "last_checked": "2026-12-20T12:52:19.678002+00:00"
     },
     {
       "id": "royal_38",
@@ -1308,13 +1308,13 @@
       "item_val_royal": 0,
       "item_val_market": 53212500,
       "sparkline": [
-        10687500,
         10690000,
+        10642500,
         10642500,
         10642500,
         10642500
       ],
-      "last_checked": "2026-12-19T12:47:20.552307+00:00"
+      "last_checked": "2026-12-20T12:52:37.132543+00:00"
     },
     {
       "id": "royal_42",
@@ -1362,13 +1362,13 @@
       "item_val_royal": 0,
       "item_val_market": 35750000,
       "sparkline": [
-        7297500,
         7300000,
         7297500,
         7297500,
+        7150000,
         7150000
       ],
-      "last_checked": "2026-12-19T12:47:39.665548+00:00"
+      "last_checked": "2026-12-20T12:52:51.473572+00:00"
     },
     {
       "id": "royal_14",
@@ -1386,18 +1386,18 @@
       "initial_royaldigi_price": null,
       "current_royaldigi_price": null,
       "suggested_price": 9850000,
-      "torob_1": 14000000,
-      "torob_2": 14200000,
-      "torob_3": 14400000,
-      "torob_4": 14500000,
-      "torob_5": 16000000,
-      "torob_price": 14000000,
+      "torob_1": 13900000,
+      "torob_2": 14100000,
+      "torob_3": 14200000,
+      "torob_4": 14400000,
+      "torob_5": 14500000,
+      "torob_price": 13900000,
       "initial_torob_price": 8300000,
-      "current_torob_price": 14000000,
+      "current_torob_price": 13900000,
       "digikala_price": 19500000,
       "initial_digikala_price": 19500000,
       "current_digikala_price": 19500000,
-      "market_avg_price": 16750000,
+      "market_avg_price": 16700000,
       "top5_status": "no_royal",
       "top3_status": "no_royal",
       "top5_badge": "ناموجود در رویال",
@@ -1414,15 +1414,15 @@
       "digikala_url": null,
       "notes": "اینا هواوی هستن همه سالم و باتری دارن و کابل برق | سالمن بدون کابل و بدون باتری ( دوتاش باتری داره سه تا نداره )",
       "item_val_royal": 0,
-      "item_val_market": 83750000,
+      "item_val_market": 83500000,
       "sparkline": [
         16750000,
+        16700000,
+        16700000,
         16750000,
-        16700000,
-        16700000,
-        16750000
+        16700000
       ],
-      "last_checked": "2026-12-19T12:47:45.283960+00:00"
+      "last_checked": "2026-12-20T12:52:56.733975+00:00"
     },
     {
       "id": "royal_39",
@@ -1476,7 +1476,7 @@
         7000000,
         7000000
       ],
-      "last_checked": "2026-12-19T12:47:51.327819+00:00"
+      "last_checked": "2026-12-20T12:53:03.203619+00:00"
     },
     {
       "id": "royal_25",
@@ -1494,43 +1494,43 @@
       "initial_royaldigi_price": 5380000,
       "current_royaldigi_price": 5380000,
       "suggested_price": 4990000,
-      "torob_1": 6290000,
-      "torob_2": 6350000,
-      "torob_3": 6499999,
-      "torob_4": 6500000,
-      "torob_5": 6500000,
-      "torob_price": 6290000,
+      "torob_1": 6350000,
+      "torob_2": 6499999,
+      "torob_3": 6500000,
+      "torob_4": 6600000,
+      "torob_5": 6600000,
+      "torob_price": 6350000,
       "initial_torob_price": 4950000,
-      "current_torob_price": 6290000,
+      "current_torob_price": 6350000,
       "digikala_price": 5790000,
       "initial_digikala_price": 5790000,
       "current_digikala_price": 5790000,
-      "market_avg_price": 6040000,
+      "market_avg_price": 6070000,
       "top5_status": "lower_than_top_1",
       "top3_status": "lower_than_top_1",
       "top5_badge": "⚠️ اخطار: ارزان‌تر از رتبه ۱ (سود سوخته)",
       "top3_badge": "⚠️ اخطار: ارزان‌تر از رتبه ۱ (سود سوخته)",
-      "top5_rank_label": "-910,000 ت از کف ترب (-14.5%)",
-      "top3_rank_label": "-910,000 ت از کف ترب (-14.5%)",
-      "top5_explanation": "قیمت رویال 910,000 تومان از کف ترب ارزان‌تر است (کاهش بی‌دلیل سود).",
-      "top3_explanation": "قیمت رویال 910,000 تومان از کف ترب ارزان‌تر است (کاهش بی‌دلیل سود).",
+      "top5_rank_label": "-970,000 ت از کف ترب (-15.3%)",
+      "top3_rank_label": "-970,000 ت از کف ترب (-15.3%)",
+      "top5_explanation": "قیمت رویال 970,000 تومان از کف ترب ارزان‌تر است (کاهش بی‌دلیل سود).",
+      "top3_explanation": "قیمت رویال 970,000 تومان از کف ترب ارزان‌تر است (کاهش بی‌دلیل سود).",
       "is_alert": true,
       "alert_level": "warning",
-      "diff_from_target": -910000,
+      "diff_from_target": -970000,
       "royaldigi_url": "https://royaldigi.ir/product/irancell-fd-i40-b2/",
       "torob_url": "https://torob.com/p/a348a5ed-09a0-4cab-a972-63338b4fc348/%D9%85%D9%88%D8%AF%D9%85-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%D8%B3%D9%84-%D9%85%D8%AF%D9%84-fd-i40-b2/",
       "digikala_url": "https://www.digikala.com/product/dkp-17614226/",
       "notes": "یکی کارتنش خرابه یکی سلفون نداره ولی نو هست 4 تا پلمپ سلفون دار هست",
       "item_val_royal": 21520000,
-      "item_val_market": 24160000,
+      "item_val_market": 24280000,
       "sparkline": [
-        7078500,
+        5380000,
         5380000,
         5380000,
         5380000,
         5380000
       ],
-      "last_checked": "2026-12-19T12:48:11.203483+00:00"
+      "last_checked": "2026-12-20T12:53:24.240552+00:00"
     },
     {
       "id": "royal_44",
@@ -1584,7 +1584,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T12:48:30.689777+00:00"
+      "last_checked": "2026-12-20T12:53:39.010368+00:00"
     },
     {
       "id": "royal_43",
@@ -1605,8 +1605,8 @@
       "torob_1": 6600000,
       "torob_2": 10000000,
       "torob_3": 12440000,
-      "torob_4": 12450000,
-      "torob_5": 12500000,
+      "torob_4": 12500000,
+      "torob_5": 13599000,
       "torob_price": 6600000,
       "initial_torob_price": 22950000,
       "current_torob_price": 6600000,
@@ -1634,11 +1634,11 @@
       "sparkline": [
         21175000,
         21175000,
-        21175000,
+        18250000,
         18250000,
         18250000
       ],
-      "last_checked": "2026-12-19T12:48:36.146824+00:00"
+      "last_checked": "2026-12-20T12:53:43.920164+00:00"
     },
     {
       "id": "royal_36",
@@ -1657,10 +1657,10 @@
       "current_royaldigi_price": null,
       "suggested_price": 11500000,
       "torob_1": 14000000,
-      "torob_2": 14150000,
+      "torob_2": 14145000,
       "torob_3": 14150000,
-      "torob_4": 14389000,
-      "torob_5": 14390000,
+      "torob_4": 14150000,
+      "torob_5": 14389000,
       "torob_price": 14000000,
       "initial_torob_price": 10799000,
       "current_torob_price": 14000000,
@@ -1692,7 +1692,7 @@
         16750000,
         16750000
       ],
-      "last_checked": "2026-12-19T12:48:55.565938+00:00"
+      "last_checked": "2026-12-20T12:54:00.674677+00:00"
     },
     {
       "id": "royal_52",
@@ -1740,13 +1740,13 @@
       "item_val_royal": 21420000,
       "item_val_market": 20997000,
       "sparkline": [
-        8305000,
+        7140000,
         7140000,
         7140000,
         7140000,
         7140000
       ],
-      "last_checked": "2026-12-19T12:49:13.991043+00:00"
+      "last_checked": "2026-12-20T12:54:19.362214+00:00"
     },
     {
       "id": "royal_60",
@@ -1764,18 +1764,18 @@
       "initial_royaldigi_price": null,
       "current_royaldigi_price": null,
       "suggested_price": 7040000,
-      "torob_1": 13450000,
-      "torob_2": 13489000,
-      "torob_3": null,
+      "torob_1": 10569900,
+      "torob_2": 13450000,
+      "torob_3": 13489000,
       "torob_4": null,
       "torob_5": null,
-      "torob_price": 13450000,
+      "torob_price": 10569900,
       "initial_torob_price": 7000000,
-      "current_torob_price": 13450000,
+      "current_torob_price": 10569900,
       "digikala_price": 7100000,
       "initial_digikala_price": 7100000,
       "current_digikala_price": 7100000,
-      "market_avg_price": 10275000,
+      "market_avg_price": 8834950,
       "top5_status": "no_royal",
       "top3_status": "no_royal",
       "top5_badge": "ناموجود در رویال",
@@ -1792,15 +1792,15 @@
       "digikala_url": null,
       "notes": "کار نکردن  ،  میگن تلفنش وصلش نمیشه",
       "item_val_royal": 0,
-      "item_val_market": 30825000,
+      "item_val_market": 26504850,
       "sparkline": [
         10275000,
         10275000,
         10275000,
         10275000,
-        10275000
+        8834950
       ],
-      "last_checked": "2026-12-19T12:49:30.509066+00:00"
+      "last_checked": "2026-12-20T12:54:36.592034+00:00"
     },
     {
       "id": "royal_67",
@@ -1854,7 +1854,7 @@
         2500000,
         2500000
       ],
-      "last_checked": "2026-12-19T12:49:36.590380+00:00"
+      "last_checked": "2026-12-20T12:54:42.139153+00:00"
     },
     {
       "id": "royal_49",
@@ -1873,10 +1873,10 @@
       "current_royaldigi_price": 10100000,
       "suggested_price": 6970000,
       "torob_1": 9000000,
-      "torob_2": 9146000,
-      "torob_3": 9189990,
-      "torob_4": 9800000,
-      "torob_5": 9900000,
+      "torob_2": 9071917,
+      "torob_3": 9146000,
+      "torob_4": 9189990,
+      "torob_5": 9800000,
       "torob_price": 9000000,
       "initial_torob_price": 6500000,
       "current_torob_price": 9000000,
@@ -1888,13 +1888,13 @@
       "top3_status": "higher_than_top_5",
       "top5_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
       "top3_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
-      "top5_rank_label": "+200,000 ت از رتبه 5 ترب (+2.0%)",
-      "top3_rank_label": "+200,000 ت از رتبه 5 ترب (+2.0%)",
-      "top5_explanation": "قیمت رویال 200,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
-      "top3_explanation": "قیمت رویال 200,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top5_rank_label": "+300,000 ت از رتبه 5 ترب (+3.1%)",
+      "top3_rank_label": "+300,000 ت از رتبه 5 ترب (+3.1%)",
+      "top5_explanation": "قیمت رویال 300,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top3_explanation": "قیمت رویال 300,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
       "is_alert": true,
       "alert_level": "danger",
-      "diff_from_target": 200000,
+      "diff_from_target": 300000,
       "royaldigi_url": "https://royaldigi.ir/product/utel-l443/",
       "torob_url": "https://torob.com/p/b89e0089-8f3b-43b9-9cb0-2ce1353a37a2/",
       "digikala_url": "https://www.digikala.com/product/dkp-5189961/",
@@ -1902,13 +1902,13 @@
       "item_val_royal": 20200000,
       "item_val_market": 16150000,
       "sparkline": [
-        9000000,
+        10100000,
         10100000,
         10100000,
         10100000,
         10100000
       ],
-      "last_checked": "2026-12-19T12:49:39.520704+00:00"
+      "last_checked": "2026-12-20T12:54:46.618814+00:00"
     },
     {
       "id": "royal_51",
@@ -1927,10 +1927,10 @@
       "current_royaldigi_price": 10100000,
       "suggested_price": 6970000,
       "torob_1": 9000000,
-      "torob_2": 9146000,
-      "torob_3": 9189990,
-      "torob_4": 9800000,
-      "torob_5": 9900000,
+      "torob_2": 9071917,
+      "torob_3": 9146000,
+      "torob_4": 9189990,
+      "torob_5": 9800000,
       "torob_price": 9000000,
       "initial_torob_price": 6500000,
       "current_torob_price": 9000000,
@@ -1942,13 +1942,13 @@
       "top3_status": "higher_than_top_5",
       "top5_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
       "top3_badge": "❌ اخطار: گران‌تر از ۵ رتبه اول",
-      "top5_rank_label": "+200,000 ت از رتبه 5 ترب (+2.0%)",
-      "top3_rank_label": "+200,000 ت از رتبه 5 ترب (+2.0%)",
-      "top5_explanation": "قیمت رویال 200,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
-      "top3_explanation": "قیمت رویال 200,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top5_rank_label": "+300,000 ت از رتبه 5 ترب (+3.1%)",
+      "top3_rank_label": "+300,000 ت از رتبه 5 ترب (+3.1%)",
+      "top5_explanation": "قیمت رویال 300,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
+      "top3_explanation": "قیمت رویال 300,000 تومان از رتبه 5 ترب بیشتر است و در ۵ نتیجه اول دیده نمی‌شوید.",
       "is_alert": true,
       "alert_level": "danger",
-      "diff_from_target": 200000,
+      "diff_from_target": 300000,
       "royaldigi_url": "https://royaldigi.ir/product/utel-l443/",
       "torob_url": "https://torob.com/p/b89e0089-8f3b-43b9-9cb0-2ce1353a37a2/",
       "digikala_url": "https://www.digikala.com/product/dkp-5189961/",
@@ -1956,13 +1956,13 @@
       "item_val_royal": 20200000,
       "item_val_market": 16150000,
       "sparkline": [
-        9000000,
+        10100000,
         10100000,
         10100000,
         10100000,
         10100000
       ],
-      "last_checked": "2026-12-19T12:49:56.123743+00:00"
+      "last_checked": "2026-12-20T12:55:04.597460+00:00"
     },
     {
       "id": "royal_41",
@@ -1983,8 +1983,8 @@
       "torob_1": 14487000,
       "torob_2": 15800000,
       "torob_3": 17409000,
-      "torob_4": 17500000,
-      "torob_5": 17999000,
+      "torob_4": 17999000,
+      "torob_5": 18498000,
       "torob_price": 14487000,
       "initial_torob_price": 11880000,
       "current_torob_price": 14487000,
@@ -1994,12 +1994,12 @@
       "market_avg_price": 14487000,
       "top5_status": "in_top_5",
       "top3_status": "in_top_5",
-      "top5_badge": "✓ رتبه ۵ ترب (مجاز)",
-      "top3_badge": "✓ رتبه ۵ ترب (مجاز)",
-      "top5_rank_label": "رتبه ۵ ترب (مجاز)",
-      "top3_rank_label": "رتبه ۵ ترب (مجاز)",
-      "top5_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۵ ترب (مجاز)).",
-      "top3_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۵ ترب (مجاز)).",
+      "top5_badge": "✓ رتبه ۴ ترب (رقابتی)",
+      "top3_badge": "✓ رتبه ۴ ترب (رقابتی)",
+      "top5_rank_label": "رتبه ۴ ترب (رقابتی)",
+      "top3_rank_label": "رتبه ۴ ترب (رقابتی)",
+      "top5_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۴ ترب (رقابتی)).",
+      "top3_explanation": "قیمت رویال‌دیجی بین ۵ فروشنده اول ترب قرار دارد (رتبه ۴ ترب (رقابتی)).",
       "is_alert": false,
       "alert_level": "success",
       "diff_from_target": 0,
@@ -2010,13 +2010,13 @@
       "item_val_royal": 35460000,
       "item_val_market": 28974000,
       "sparkline": [
-        23534500,
+        17730000,
         17730000,
         17730000,
         17730000,
         17730000
       ],
-      "last_checked": "2026-12-19T12:50:13.304938+00:00"
+      "last_checked": "2026-12-20T12:55:22.995832+00:00"
     },
     {
       "id": "royal_5",
@@ -2036,9 +2036,9 @@
       "suggested_price": 3970000,
       "torob_1": 4599936,
       "torob_2": 6000000,
-      "torob_3": 6450000,
-      "torob_4": 6650000,
-      "torob_5": 6700000,
+      "torob_3": 6650000,
+      "torob_4": 6700000,
+      "torob_5": 6800000,
       "torob_price": 4599936,
       "initial_torob_price": 3900000,
       "current_torob_price": 4599936,
@@ -2064,13 +2064,13 @@
       "item_val_royal": 69600000,
       "item_val_market": 66374520,
       "sparkline": [
-        7150000,
+        4640000,
         4640000,
         4640000,
         4640000,
         4640000
       ],
-      "last_checked": "2026-12-19T12:50:33.939831+00:00"
+      "last_checked": "2026-12-20T12:55:43.506433+00:00"
     },
     {
       "id": "royal_15",
@@ -2088,18 +2088,18 @@
       "initial_royaldigi_price": null,
       "current_royaldigi_price": null,
       "suggested_price": 18480000,
-      "torob_1": 14000000,
-      "torob_2": 14200000,
-      "torob_3": 14400000,
-      "torob_4": 14500000,
-      "torob_5": 16000000,
-      "torob_price": 14000000,
+      "torob_1": 13900000,
+      "torob_2": 14100000,
+      "torob_3": 14200000,
+      "torob_4": 14400000,
+      "torob_5": 14500000,
+      "torob_price": 13900000,
       "initial_torob_price": 8300000,
-      "current_torob_price": 14000000,
+      "current_torob_price": 13900000,
       "digikala_price": null,
       "initial_digikala_price": null,
       "current_digikala_price": null,
-      "market_avg_price": 14000000,
+      "market_avg_price": 13900000,
       "top5_status": "no_royal",
       "top3_status": "no_royal",
       "top5_badge": "ناموجود در رویال",
@@ -2116,15 +2116,15 @@
       "digikala_url": null,
       "notes": "اینا هواوی هستن همه سالم و باتری دارن و کابل برق | سالمن بدون کابل و بدون باتری ( دوتاش باتری داره سه تا نداره )",
       "item_val_royal": 0,
-      "item_val_market": 42000000,
+      "item_val_market": 41700000,
       "sparkline": [
         14000000,
+        13900000,
+        13900000,
         14000000,
-        13900000,
-        13900000,
-        14000000
+        13900000
       ],
-      "last_checked": "2026-12-19T12:50:53.398689+00:00"
+      "last_checked": "2026-12-20T12:55:58.898167+00:00"
     },
     {
       "id": "royal_64",
@@ -2178,7 +2178,7 @@
         10000000,
         10000000
       ],
-      "last_checked": "2026-12-19T12:51:02.020554+00:00"
+      "last_checked": "2026-12-20T12:56:04.539938+00:00"
     },
     {
       "id": "royal_61",
@@ -2232,7 +2232,7 @@
         5000000,
         5000000
       ],
-      "last_checked": "2026-12-19T12:51:17.809710+00:00"
+      "last_checked": "2026-12-20T12:56:24.134222+00:00"
     },
     {
       "id": "royal_59",
@@ -2286,7 +2286,7 @@
         6980000,
         6980000
       ],
-      "last_checked": "2026-12-19T12:51:23.630859+00:00"
+      "last_checked": "2026-12-20T12:56:29.477798+00:00"
     },
     {
       "id": "royal_56",
@@ -2340,7 +2340,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T12:51:56.315037+00:00"
+      "last_checked": "2026-12-20T12:56:51.815029+00:00"
     },
     {
       "id": "royal_77",
@@ -2388,13 +2388,13 @@
       "item_val_royal": 15230000,
       "item_val_market": 14000000,
       "sparkline": [
-        8635000,
+        7615000,
         7615000,
         7615000,
         7615000,
         7615000
       ],
-      "last_checked": "2026-12-19T12:52:21.657487+00:00"
+      "last_checked": "2026-12-20T12:57:13.251873+00:00"
     },
     {
       "id": "royal_32",
@@ -2448,7 +2448,7 @@
         4800000,
         4800000
       ],
-      "last_checked": "2026-12-19T12:52:45.981004+00:00"
+      "last_checked": "2026-12-20T12:57:34.526823+00:00"
     },
     {
       "id": "royal_21",
@@ -2496,13 +2496,13 @@
       "item_val_royal": 0,
       "item_val_market": 12685000,
       "sparkline": [
-        7260000,
+        6342500,
         6342500,
         6342500,
         6342500,
         6342500
       ],
-      "last_checked": "2026-12-19T12:53:04.098583+00:00"
+      "last_checked": "2026-12-20T12:57:50.333052+00:00"
     },
     {
       "id": "royal_76",
@@ -2550,13 +2550,13 @@
       "item_val_royal": 25400000,
       "item_val_market": 19700000,
       "sparkline": [
-        15675000,
+        12700000,
         12700000,
         12700000,
         12700000,
         12700000
       ],
-      "last_checked": "2026-12-19T12:53:27.143218+00:00"
+      "last_checked": "2026-12-20T12:58:08.399018+00:00"
     },
     {
       "id": "royal_68",
@@ -2604,13 +2604,13 @@
       "item_val_royal": 4395000,
       "item_val_market": 3612500,
       "sparkline": [
-        5115000,
+        4395000,
         4395000,
         4395000,
         4395000,
         4395000
       ],
-      "last_checked": "2026-12-19T12:53:49.823426+00:00"
+      "last_checked": "2026-12-20T12:58:28.747133+00:00"
     },
     {
       "id": "royal_82",
@@ -2658,13 +2658,13 @@
       "item_val_royal": 18904000,
       "item_val_market": 13380000,
       "sparkline": [
-        9861500,
+        9452000,
         9452000,
         9452000,
         9452000,
         9452000
       ],
-      "last_checked": "2026-12-19T12:54:14.039161+00:00"
+      "last_checked": "2026-12-20T12:58:51.706252+00:00"
     },
     {
       "id": "royal_40",
@@ -2712,13 +2712,13 @@
       "item_val_royal": 35460000,
       "item_val_market": 23780000,
       "sparkline": [
-        23534500,
+        17730000,
         17730000,
         17730000,
         17730000,
         17730000
       ],
-      "last_checked": "2026-12-19T12:54:37.510614+00:00"
+      "last_checked": "2026-12-20T12:59:09.855274+00:00"
     },
     {
       "id": "royal_88",
@@ -2766,13 +2766,13 @@
       "item_val_royal": 24700000,
       "item_val_market": 22000000,
       "sparkline": [
-        22953700,
+        12350000,
         12350000,
         12350000,
         12350000,
         12350000
       ],
-      "last_checked": "2026-12-19T12:54:59.028851+00:00"
+      "last_checked": "2026-12-20T12:59:29.726941+00:00"
     },
     {
       "id": "royal_62",
@@ -2820,13 +2820,13 @@
       "item_val_royal": 22500000,
       "item_val_market": 20450000,
       "sparkline": [
-        15620000,
+        11250000,
         11250000,
         11250000,
         11250000,
         11250000
       ],
-      "last_checked": "2026-12-19T12:55:21.138027+00:00"
+      "last_checked": "2026-12-20T12:59:50.583893+00:00"
     },
     {
       "id": "royal_85",
@@ -2880,7 +2880,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T12:55:43.395506+00:00"
+      "last_checked": "2026-12-20T13:00:10.577134+00:00"
     },
     {
       "id": "royal_46",
@@ -2928,13 +2928,13 @@
       "item_val_royal": 33000000,
       "item_val_market": 25935000,
       "sparkline": [
-        15950000,
+        11000000,
         11000000,
         11000000,
         11000000,
         11000000
       ],
-      "last_checked": "2026-12-19T12:56:06.767848+00:00"
+      "last_checked": "2026-12-20T13:00:31.781299+00:00"
     },
     {
       "id": "royal_87",
@@ -2982,13 +2982,13 @@
       "item_val_royal": 20780000,
       "item_val_market": 11600000,
       "sparkline": [
-        9890000,
+        10390000,
         10390000,
         10390000,
         10390000,
         10390000
       ],
-      "last_checked": "2026-12-19T12:56:27.949569+00:00"
+      "last_checked": "2026-12-20T13:00:50.088791+00:00"
     },
     {
       "id": "royal_80",
@@ -3042,7 +3042,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T12:56:57.804900+00:00"
+      "last_checked": "2026-12-20T13:01:10.603100+00:00"
     },
     {
       "id": "royal_81",
@@ -3096,7 +3096,7 @@
         4500000,
         4500000
       ],
-      "last_checked": "2026-12-19T12:57:00.891418+00:00"
+      "last_checked": "2026-12-20T13:01:13.883063+00:00"
     },
     {
       "id": "royal_73",
@@ -3150,7 +3150,7 @@
         6337500,
         6337500
       ],
-      "last_checked": "2026-12-19T12:57:20.875282+00:00"
+      "last_checked": "2026-12-20T13:01:33.783778+00:00"
     },
     {
       "id": "royal_34",
@@ -3204,7 +3204,7 @@
         6460000,
         6460000
       ],
-      "last_checked": "2026-12-19T12:57:49.594032+00:00"
+      "last_checked": "2026-12-20T13:01:54.987531+00:00"
     },
     {
       "id": "royal_71",
@@ -3258,7 +3258,7 @@
         8500000,
         8500000
       ],
-      "last_checked": "2026-12-19T12:58:16.011755+00:00"
+      "last_checked": "2026-12-20T13:02:14.425927+00:00"
     },
     {
       "id": "royal_55",
@@ -3306,13 +3306,13 @@
       "item_val_royal": 0,
       "item_val_market": 8482400,
       "sparkline": [
-        5440000,
+        4241200,
         4241200,
         4241200,
         4241200,
         4241200
       ],
-      "last_checked": "2026-12-19T12:58:41.104889+00:00"
+      "last_checked": "2026-12-20T13:02:32.362821+00:00"
     },
     {
       "id": "royal_75",
@@ -3366,7 +3366,7 @@
         14787500,
         14787500
       ],
-      "last_checked": "2026-12-19T12:59:04.530412+00:00"
+      "last_checked": "2026-12-20T13:02:54.450167+00:00"
     },
     {
       "id": "royal_26",
@@ -3414,13 +3414,13 @@
       "item_val_royal": 21520000,
       "item_val_market": 20200000,
       "sparkline": [
-        7078500,
+        5380000,
         5380000,
         5380000,
         5380000,
         5380000
       ],
-      "last_checked": "2026-12-19T12:59:25.554799+00:00"
+      "last_checked": "2026-12-20T13:03:10.483023+00:00"
     },
     {
       "id": "royal_86",
@@ -3474,7 +3474,7 @@
         2300000,
         2300000
       ],
-      "last_checked": "2026-12-19T12:59:45.543655+00:00"
+      "last_checked": "2026-12-20T13:03:30.076621+00:00"
     },
     {
       "id": "royal_37",
@@ -3528,7 +3528,7 @@
         15259500,
         15259500
       ],
-      "last_checked": "2026-12-19T13:00:08.397264+00:00"
+      "last_checked": "2026-12-20T13:03:49.634329+00:00"
     },
     {
       "id": "royal_74",
@@ -3582,7 +3582,7 @@
         3980000,
         3980000
       ],
-      "last_checked": "2026-12-19T13:00:12.858405+00:00"
+      "last_checked": "2026-12-20T13:03:54.022675+00:00"
     },
     {
       "id": "royal_79",
@@ -3636,7 +3636,7 @@
         3743430,
         3743430
       ],
-      "last_checked": "2026-12-19T13:00:36.217061+00:00"
+      "last_checked": "2026-12-20T13:04:16.148650+00:00"
     },
     {
       "id": "royal_89",
@@ -3690,7 +3690,7 @@
         10000000,
         10000000
       ],
-      "last_checked": "2026-12-19T13:00:55.975399+00:00"
+      "last_checked": "2026-12-20T13:04:36.175574+00:00"
     },
     {
       "id": "royal_58",
@@ -3738,13 +3738,13 @@
       "item_val_royal": 9550000,
       "item_val_market": 7200000,
       "sparkline": [
-        12705000,
+        9550000,
         9550000,
         9550000,
         9550000,
         9550000
       ],
-      "last_checked": "2026-12-19T13:01:18.036145+00:00"
+      "last_checked": "2026-12-20T13:04:54.564586+00:00"
     },
     {
       "id": "royal_72",
@@ -3798,7 +3798,7 @@
         6388950,
         6388950
       ],
-      "last_checked": "2026-12-19T13:01:40.485794+00:00"
+      "last_checked": "2026-12-20T13:05:15.941324+00:00"
     },
     {
       "id": "royal_78",
@@ -3852,7 +3852,7 @@
         11000000,
         11000000
       ],
-      "last_checked": "2026-12-19T13:02:02.491148+00:00"
+      "last_checked": "2026-12-20T13:05:35.398518+00:00"
     },
     {
       "id": "royal_66",
@@ -3900,13 +3900,13 @@
       "item_val_royal": 4475000,
       "item_val_market": 4245000,
       "sparkline": [
-        4946700,
+        4475000,
         4475000,
         4475000,
         4475000,
         4475000
       ],
-      "last_checked": "2026-12-19T13:02:22.477552+00:00"
+      "last_checked": "2026-12-20T13:05:55.256029+00:00"
     },
     {
       "id": "royal_98",
@@ -3954,13 +3954,13 @@
       "item_val_royal": 12005000,
       "item_val_market": 11149500,
       "sparkline": [
-        6028000,
+        12005000,
         12005000,
         12005000,
         12005000,
         12005000
       ],
-      "last_checked": "2026-12-19T13:02:45.514807+00:00"
+      "last_checked": "2026-12-20T13:06:12.230160+00:00"
     },
     {
       "id": "royal_91",
@@ -4008,13 +4008,13 @@
       "item_val_royal": 21740000,
       "item_val_market": 13125000,
       "sparkline": [
-        25795000,
+        21740000,
         21740000,
         21740000,
         21740000,
         21740000
       ],
-      "last_checked": "2026-12-19T13:03:08.364045+00:00"
+      "last_checked": "2026-12-20T13:06:32.455270+00:00"
     },
     {
       "id": "royal_90",
@@ -4062,13 +4062,13 @@
       "item_val_royal": 27370000,
       "item_val_market": 23200000,
       "sparkline": [
-        36135000,
+        27370000,
         27370000,
         27370000,
         27370000,
         27370000
       ],
-      "last_checked": "2026-12-19T13:03:18.824386+00:00"
+      "last_checked": "2026-12-20T13:06:40.548534+00:00"
     },
     {
       "id": "royal_124",
@@ -4116,13 +4116,13 @@
       "item_val_royal": 10740000,
       "item_val_market": 11149500,
       "sparkline": [
-        14487000,
+        10740000,
         10740000,
         10740000,
         10740000,
         10740000
       ],
-      "last_checked": "2026-12-19T13:03:30.000153+00:00"
+      "last_checked": "2026-12-20T13:06:48.353627+00:00"
     },
     {
       "id": "royal_94",
@@ -4170,13 +4170,13 @@
       "item_val_royal": 12010000,
       "item_val_market": 11149500,
       "sparkline": [
-        13200000,
+        12010000,
         12010000,
         12010000,
         12010000,
         12010000
       ],
-      "last_checked": "2026-12-19T13:03:51.978702+00:00"
+      "last_checked": "2026-12-20T13:07:07.657344+00:00"
     },
     {
       "id": "royal_69",
@@ -4224,13 +4224,13 @@
       "item_val_royal": 4540000,
       "item_val_market": 4190000,
       "sparkline": [
-        6875000,
+        4540000,
         4540000,
         4540000,
         4540000,
         4540000
       ],
-      "last_checked": "2026-12-19T13:04:15.037717+00:00"
+      "last_checked": "2026-12-20T13:07:31.802867+00:00"
     },
     {
       "id": "royal_102",
@@ -4278,13 +4278,13 @@
       "item_val_royal": 15498000,
       "item_val_market": 19840000,
       "sparkline": [
-        16879500,
+        15498000,
         15498000,
         15498000,
         15498000,
         15498000
       ],
-      "last_checked": "2026-12-19T13:04:39.394686+00:00"
+      "last_checked": "2026-12-20T13:07:51.224218+00:00"
     },
     {
       "id": "royal_105",
@@ -4332,13 +4332,13 @@
       "item_val_royal": 6500000,
       "item_val_market": 6925000,
       "sparkline": [
-        8908900,
+        6500000,
         6500000,
         6500000,
         6500000,
         6500000
       ],
-      "last_checked": "2026-12-19T13:05:02.602522+00:00"
+      "last_checked": "2026-12-20T13:08:10.882215+00:00"
     },
     {
       "id": "royal_97",
@@ -4386,13 +4386,13 @@
       "item_val_royal": 5980000,
       "item_val_market": 9050000,
       "sparkline": [
-        7799000,
+        5980000,
         5980000,
         5980000,
         5980000,
         5980000
       ],
-      "last_checked": "2026-12-19T13:05:26.495859+00:00"
+      "last_checked": "2026-12-20T13:08:27.866310+00:00"
     },
     {
       "id": "royal_131",
@@ -4440,13 +4440,13 @@
       "item_val_royal": 22200000,
       "item_val_market": 12150000,
       "sparkline": [
-        28237000,
+        22200000,
         22200000,
         22200000,
         22200000,
         22200000
       ],
-      "last_checked": "2026-12-19T13:05:49.307638+00:00"
+      "last_checked": "2026-12-20T13:08:49.398946+00:00"
     },
     {
       "id": "royal_92",
@@ -4494,13 +4494,13 @@
       "item_val_royal": 2652000,
       "item_val_market": 3072500,
       "sparkline": [
-        3212000,
+        2652000,
         2652000,
         2652000,
         2652000,
         2652000
       ],
-      "last_checked": "2026-12-19T13:06:10.749177+00:00"
+      "last_checked": "2026-12-20T13:09:10.506939+00:00"
     },
     {
       "id": "royal_125",
@@ -4548,13 +4548,13 @@
       "item_val_royal": 12630000,
       "item_val_market": 11149500,
       "sparkline": [
-        7678000,
+        12630000,
         12630000,
         12630000,
         12630000,
         12630000
       ],
-      "last_checked": "2026-12-19T13:06:20.671339+00:00"
+      "last_checked": "2026-12-20T13:09:22.348189+00:00"
     },
     {
       "id": "royal_117",
@@ -4608,7 +4608,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:06:40.414434+00:00"
+      "last_checked": "2026-12-20T13:09:42.519581+00:00"
     },
     {
       "id": "royal_113",
@@ -4656,13 +4656,13 @@
       "item_val_royal": 8270000,
       "item_val_market": 4200000,
       "sparkline": [
-        6765000,
+        8270000,
         8270000,
         8270000,
         8270000,
         8270000
       ],
-      "last_checked": "2026-12-19T13:07:01.440858+00:00"
+      "last_checked": "2026-12-20T13:10:02.429554+00:00"
     },
     {
       "id": "royal_126",
@@ -4710,13 +4710,13 @@
       "item_val_royal": 7840000,
       "item_val_market": 5800000,
       "sparkline": [
-        7040000,
+        7840000,
         7840000,
         7840000,
         7840000,
         7840000
       ],
-      "last_checked": "2026-12-19T13:07:23.073714+00:00"
+      "last_checked": "2026-12-20T13:10:24.331306+00:00"
     },
     {
       "id": "royal_48",
@@ -4764,13 +4764,13 @@
       "item_val_royal": 20200000,
       "item_val_market": 13350000,
       "sparkline": [
-        9000000,
+        10100000,
         10100000,
         10100000,
         10100000,
         10100000
       ],
-      "last_checked": "2026-12-19T13:07:43.469744+00:00"
+      "last_checked": "2026-12-20T13:10:43.058693+00:00"
     },
     {
       "id": "royal_50",
@@ -4818,13 +4818,13 @@
       "item_val_royal": 20200000,
       "item_val_market": 13350000,
       "sparkline": [
-        9000000,
+        10100000,
         10100000,
         10100000,
         10100000,
         10100000
       ],
-      "last_checked": "2026-12-19T13:08:09.003769+00:00"
+      "last_checked": "2026-12-20T13:11:04.483476+00:00"
     },
     {
       "id": "royal_54",
@@ -4872,13 +4872,13 @@
       "item_val_royal": 0,
       "item_val_market": 4241200,
       "sparkline": [
-        5440000,
+        4241200,
         4241200,
         4241200,
         4241200,
         4241200
       ],
-      "last_checked": "2026-12-19T13:08:33.387655+00:00"
+      "last_checked": "2026-12-20T13:11:25.477325+00:00"
     },
     {
       "id": "royal_83",
@@ -4926,13 +4926,13 @@
       "item_val_royal": 3501000,
       "item_val_market": 3112400,
       "sparkline": [
-        4400000,
+        3501000,
         3501000,
         3501000,
         3501000,
         3501000
       ],
-      "last_checked": "2026-12-19T13:08:59.718122+00:00"
+      "last_checked": "2026-12-20T13:11:43.637065+00:00"
     },
     {
       "id": "royal_96",
@@ -4980,13 +4980,13 @@
       "item_val_royal": 7900000,
       "item_val_market": 7374000,
       "sparkline": [
-        8789000,
+        7900000,
         7900000,
         7900000,
         7900000,
         7900000
       ],
-      "last_checked": "2026-12-19T13:09:22.752147+00:00"
+      "last_checked": "2026-12-20T13:12:01.346115+00:00"
     },
     {
       "id": "royal_132",
@@ -5034,13 +5034,13 @@
       "item_val_royal": 5889000,
       "item_val_market": 3580000,
       "sparkline": [
-        5888500,
+        5889000,
         5889000,
         5889000,
         5889000,
         5889000
       ],
-      "last_checked": "2026-12-19T13:09:45.282807+00:00"
+      "last_checked": "2026-12-20T13:12:22.341001+00:00"
     },
     {
       "id": "royal_109",
@@ -5088,13 +5088,13 @@
       "item_val_royal": 24750000,
       "item_val_market": 23800000,
       "sparkline": [
-        28920000,
+        24750000,
         24750000,
         24750000,
         24750000,
         24750000
       ],
-      "last_checked": "2026-12-19T13:10:08.044887+00:00"
+      "last_checked": "2026-12-20T13:12:44.284261+00:00"
     },
     {
       "id": "royal_121",
@@ -5142,13 +5142,13 @@
       "item_val_royal": 5040000,
       "item_val_market": 4500000,
       "sparkline": [
-        5850000,
+        5040000,
         5040000,
         5040000,
         5040000,
         5040000
       ],
-      "last_checked": "2026-12-19T13:10:31.446296+00:00"
+      "last_checked": "2026-12-20T13:13:02.507391+00:00"
     },
     {
       "id": "royal_57",
@@ -5196,13 +5196,13 @@
       "item_val_royal": 9550000,
       "item_val_market": 7200000,
       "sparkline": [
-        12705000,
+        9550000,
         9550000,
         9550000,
         9550000,
         9550000
       ],
-      "last_checked": "2026-12-19T13:10:53.025546+00:00"
+      "last_checked": "2026-12-20T13:13:22.592071+00:00"
     },
     {
       "id": "royal_45",
@@ -5250,13 +5250,13 @@
       "item_val_royal": 33000000,
       "item_val_market": 25935000,
       "sparkline": [
-        15950000,
+        11000000,
         11000000,
         11000000,
         11000000,
         11000000
       ],
-      "last_checked": "2026-12-19T13:11:16.457010+00:00"
+      "last_checked": "2026-12-20T13:13:45.945719+00:00"
     },
     {
       "id": "royal_65",
@@ -5304,13 +5304,13 @@
       "item_val_royal": 4475000,
       "item_val_market": 4245000,
       "sparkline": [
-        4946700,
+        4475000,
         4475000,
         4475000,
         4475000,
         4475000
       ],
-      "last_checked": "2026-12-19T13:11:39.661532+00:00"
+      "last_checked": "2026-12-20T13:14:06.500489+00:00"
     },
     {
       "id": "royal_130",
@@ -5364,7 +5364,7 @@
         3580000,
         3580000
       ],
-      "last_checked": "2026-12-19T13:11:59.391955+00:00"
+      "last_checked": "2026-12-20T13:14:26.898381+00:00"
     },
     {
       "id": "royal_33",
@@ -5418,7 +5418,7 @@
         3050000,
         3050000
       ],
-      "last_checked": "2026-12-19T13:12:22.364066+00:00"
+      "last_checked": "2026-12-20T13:14:45.127123+00:00"
     },
     {
       "id": "royal_133",
@@ -5466,13 +5466,13 @@
       "item_val_royal": 27370000,
       "item_val_market": 20128500,
       "sparkline": [
-        36135000,
+        27370000,
         27370000,
         27370000,
         27370000,
         27370000
       ],
-      "last_checked": "2026-12-19T13:12:32.632807+00:00"
+      "last_checked": "2026-12-20T13:14:52.915336+00:00"
     },
     {
       "id": "royal_17",
@@ -5520,13 +5520,13 @@
       "item_val_royal": 72360000,
       "item_val_market": 72360000,
       "sparkline": [
-        15814700,
+        12060000,
         12060000,
         12060000,
         12060000,
         12060000
       ],
-      "last_checked": "2026-12-19T13:12:43.994334+00:00"
+      "last_checked": "2026-12-20T13:15:01.495215+00:00"
     },
     {
       "id": "royal_70",
@@ -5574,13 +5574,13 @@
       "item_val_royal": 4540000,
       "item_val_market": 4190000,
       "sparkline": [
-        6875000,
+        4540000,
         4540000,
         4540000,
         4540000,
         4540000
       ],
-      "last_checked": "2026-12-19T13:13:04.979785+00:00"
+      "last_checked": "2026-12-20T13:15:20.695512+00:00"
     },
     {
       "id": "royal_93",
@@ -5634,7 +5634,7 @@
         4650000,
         4650000
       ],
-      "last_checked": "2026-12-19T13:13:28.129125+00:00"
+      "last_checked": "2026-12-20T13:15:40.660699+00:00"
     },
     {
       "id": "royal_100",
@@ -5688,7 +5688,7 @@
         9200000,
         9200000
       ],
-      "last_checked": "2026-12-19T13:13:49.815118+00:00"
+      "last_checked": "2026-12-20T13:16:01.513812+00:00"
     },
     {
       "id": "royal_114",
@@ -5742,7 +5742,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:14:13.129614+00:00"
+      "last_checked": "2026-12-20T13:16:24.604762+00:00"
     },
     {
       "id": "royal_120",
@@ -5796,7 +5796,7 @@
         12275000,
         12275000
       ],
-      "last_checked": "2026-12-19T13:14:36.387270+00:00"
+      "last_checked": "2026-12-20T13:16:48.109106+00:00"
     },
     {
       "id": "royal_129",
@@ -5850,7 +5850,7 @@
         2250000,
         2250000
       ],
-      "last_checked": "2026-12-19T13:14:57.610458+00:00"
+      "last_checked": "2026-12-20T13:17:09.207740+00:00"
     },
     {
       "id": "royal_95",
@@ -5904,7 +5904,7 @@
         3580000,
         3580000
       ],
-      "last_checked": "2026-12-19T13:15:18.443160+00:00"
+      "last_checked": "2026-12-20T13:17:29.079420+00:00"
     },
     {
       "id": "royal_101",
@@ -5958,7 +5958,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:15:40.957922+00:00"
+      "last_checked": "2026-12-20T13:17:49.178657+00:00"
     },
     {
       "id": "royal_127",
@@ -6012,7 +6012,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:16:02.653150+00:00"
+      "last_checked": "2026-12-20T13:18:11.040716+00:00"
     },
     {
       "id": "royal_110",
@@ -6066,7 +6066,7 @@
         6900000,
         6900000
       ],
-      "last_checked": "2026-12-19T13:16:24.113214+00:00"
+      "last_checked": "2026-12-20T13:18:29.788927+00:00"
     },
     {
       "id": "royal_128",
@@ -6120,7 +6120,7 @@
         10000000,
         10000000
       ],
-      "last_checked": "2026-12-19T13:16:48.713291+00:00"
+      "last_checked": "2026-12-20T13:18:52.126326+00:00"
     },
     {
       "id": "royal_111",
@@ -6174,7 +6174,7 @@
         8900000,
         8900000
       ],
-      "last_checked": "2026-12-19T13:17:10.832254+00:00"
+      "last_checked": "2026-12-20T13:19:10.962203+00:00"
     },
     {
       "id": "royal_84",
@@ -6222,13 +6222,13 @@
       "item_val_royal": 3501000,
       "item_val_market": 3112400,
       "sparkline": [
-        4400000,
+        3501000,
         3501000,
         3501000,
         3501000,
         3501000
       ],
-      "last_checked": "2026-12-19T13:17:30.667943+00:00"
+      "last_checked": "2026-12-20T13:19:31.689860+00:00"
     },
     {
       "id": "royal_112",
@@ -6282,7 +6282,7 @@
         4400000,
         4400000
       ],
-      "last_checked": "2026-12-19T13:17:51.587210+00:00"
+      "last_checked": "2026-12-20T13:19:55.978479+00:00"
     },
     {
       "id": "royal_106",
@@ -6336,7 +6336,7 @@
         5248000,
         5248000
       ],
-      "last_checked": "2026-12-19T13:18:16.061431+00:00"
+      "last_checked": "2026-12-20T13:20:14.035945+00:00"
     },
     {
       "id": "royal_63",
@@ -6384,13 +6384,13 @@
       "item_val_royal": 22500000,
       "item_val_market": 20450000,
       "sparkline": [
-        15620000,
+        11250000,
         11250000,
         11250000,
         11250000,
         11250000
       ],
-      "last_checked": "2026-12-19T13:18:35.607968+00:00"
+      "last_checked": "2026-12-20T13:20:34.080905+00:00"
     },
     {
       "id": "royal_122",
@@ -6444,7 +6444,7 @@
         5950000,
         5950000
       ],
-      "last_checked": "2026-12-19T13:18:56.533397+00:00"
+      "last_checked": "2026-12-20T13:20:52.344255+00:00"
     },
     {
       "id": "royal_116",
@@ -6498,7 +6498,7 @@
         8350000,
         8350000
       ],
-      "last_checked": "2026-12-19T13:19:20.396690+00:00"
+      "last_checked": "2026-12-20T13:21:13.433504+00:00"
     },
     {
       "id": "royal_35",
@@ -6552,7 +6552,7 @@
         15150000,
         15150000
       ],
-      "last_checked": "2026-12-19T13:19:31.418688+00:00"
+      "last_checked": "2026-12-20T13:21:21.025625+00:00"
     },
     {
       "id": "royal_115",
@@ -6606,7 +6606,7 @@
         13850000,
         13850000
       ],
-      "last_checked": "2026-12-19T13:19:52.240386+00:00"
+      "last_checked": "2026-12-20T13:21:41.249406+00:00"
     },
     {
       "id": "royal_53",
@@ -6654,13 +6654,13 @@
       "item_val_royal": 21420000,
       "item_val_market": 28800000,
       "sparkline": [
-        8305000,
+        7140000,
         7140000,
         7140000,
         7140000,
         7140000
       ],
-      "last_checked": "2026-12-19T13:20:02.157951+00:00"
+      "last_checked": "2026-12-20T13:21:49.532541+00:00"
     },
     {
       "id": "royal_123",
@@ -6714,7 +6714,7 @@
         13000000,
         13000000
       ],
-      "last_checked": "2026-12-19T13:20:26.043539+00:00"
+      "last_checked": "2026-12-20T13:22:07.368560+00:00"
     },
     {
       "id": "royal_103",
@@ -6768,7 +6768,7 @@
         15150000,
         15150000
       ],
-      "last_checked": "2026-12-19T13:20:48.970226+00:00"
+      "last_checked": "2026-12-20T13:22:26.994438+00:00"
     },
     {
       "id": "royal_107",
@@ -6822,7 +6822,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:21:10.752576+00:00"
+      "last_checked": "2026-12-20T13:22:46.706168+00:00"
     },
     {
       "id": "royal_47",
@@ -6870,13 +6870,13 @@
       "item_val_royal": 33000000,
       "item_val_market": 25935000,
       "sparkline": [
-        15950000,
+        11000000,
         11000000,
         11000000,
         11000000,
         11000000
       ],
-      "last_checked": "2026-12-19T13:21:32.286508+00:00"
+      "last_checked": "2026-12-20T13:23:04.682426+00:00"
     },
     {
       "id": "royal_108",
@@ -6930,7 +6930,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:21:53.338880+00:00"
+      "last_checked": "2026-12-20T13:23:23.337692+00:00"
     },
     {
       "id": "royal_118",
@@ -6984,7 +6984,7 @@
         6690000,
         6690000
       ],
-      "last_checked": "2026-12-19T13:22:17.442206+00:00"
+      "last_checked": "2026-12-20T13:23:42.211529+00:00"
     },
     {
       "id": "royal_119",
@@ -7038,7 +7038,7 @@
         9000000,
         9000000
       ],
-      "last_checked": "2026-12-19T13:22:41.036550+00:00"
+      "last_checked": "2026-12-20T13:24:01.307807+00:00"
     },
     {
       "id": "royal_99",
@@ -7092,7 +7092,7 @@
         9945000,
         9945000
       ],
-      "last_checked": "2026-12-19T13:23:04.732387+00:00"
+      "last_checked": "2026-12-20T13:24:22.227704+00:00"
     },
     {
       "id": "royal_29",
@@ -7140,13 +7140,13 @@
       "item_val_royal": 108750000,
       "item_val_market": 36756000,
       "sparkline": [
-        8292900,
+        21750000,
         21750000,
         21750000,
         21750000,
         21750000
       ],
-      "last_checked": "2026-12-19T13:23:27.867681+00:00"
+      "last_checked": "2026-12-20T13:24:41.136838+00:00"
     },
     {
       "id": "royal_104",
@@ -7200,7 +7200,7 @@
         19000000,
         19000000
       ],
-      "last_checked": "2026-12-19T13:23:51.737674+00:00"
+      "last_checked": "2026-12-20T13:25:02.987731+00:00"
     },
     {
       "id": "royal_134",
@@ -7254,7 +7254,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:24:12.918453+00:00"
+      "last_checked": "2026-12-20T13:25:22.348165+00:00"
     },
     {
       "id": "royal_135",
@@ -7308,7 +7308,7 @@
         5280800,
         5280800
       ],
-      "last_checked": "2026-12-19T13:24:23.741399+00:00"
+      "last_checked": "2026-12-20T13:25:31.547942+00:00"
     },
     {
       "id": "royal_136",
@@ -7362,7 +7362,7 @@
         6500000,
         6500000
       ],
-      "last_checked": "2026-12-19T13:24:34.396320+00:00"
+      "last_checked": "2026-12-20T13:25:39.913806+00:00"
     },
     {
       "id": "royal_137",
@@ -7416,7 +7416,7 @@
         9250000,
         9250000
       ],
-      "last_checked": "2026-12-19T13:24:45.507192+00:00"
+      "last_checked": "2026-12-20T13:25:47.464602+00:00"
     },
     {
       "id": "royal_138",
@@ -7470,7 +7470,7 @@
         12000000,
         12000000
       ],
-      "last_checked": "2026-12-19T13:24:55.305734+00:00"
+      "last_checked": "2026-12-20T13:25:57.187234+00:00"
     },
     {
       "id": "royal_139",
@@ -7524,7 +7524,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:25:05.645285+00:00"
+      "last_checked": "2026-12-20T13:26:05.843502+00:00"
     },
     {
       "id": "royal_140",
@@ -7578,7 +7578,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:25:09.590157+00:00"
+      "last_checked": "2026-12-20T13:26:10.155502+00:00"
     },
     {
       "id": "royal_141",
@@ -7632,7 +7632,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:25:20.005122+00:00"
+      "last_checked": "2026-12-20T13:26:18.720639+00:00"
     },
     {
       "id": "royal_142",
@@ -7686,7 +7686,7 @@
         3000000,
         3000000
       ],
-      "last_checked": "2026-12-19T13:25:29.564317+00:00"
+      "last_checked": "2026-12-20T13:26:29.136508+00:00"
     },
     {
       "id": "royal_143",
@@ -7740,7 +7740,7 @@
         3050000,
         3050000
       ],
-      "last_checked": "2026-12-19T13:25:38.882045+00:00"
+      "last_checked": "2026-12-20T13:26:38.002921+00:00"
     },
     {
       "id": "royal_144",
@@ -7794,7 +7794,7 @@
         9350000,
         9350000
       ],
-      "last_checked": "2026-12-19T13:25:49.365057+00:00"
+      "last_checked": "2026-12-20T13:26:47.335870+00:00"
     },
     {
       "id": "royal_145",
@@ -7848,7 +7848,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:25:57.631247+00:00"
+      "last_checked": "2026-12-20T13:26:54.094335+00:00"
     },
     {
       "id": "royal_146",
@@ -7902,7 +7902,7 @@
         1344500,
         1344500
       ],
-      "last_checked": "2026-12-19T13:26:02.817179+00:00"
+      "last_checked": "2026-12-20T13:26:59.140199+00:00"
     },
     {
       "id": "royal_147",
@@ -7956,7 +7956,7 @@
         2350000,
         2350000
       ],
-      "last_checked": "2026-12-19T13:26:12.491700+00:00"
+      "last_checked": "2026-12-20T13:27:07.377560+00:00"
     },
     {
       "id": "royal_148",
@@ -8010,7 +8010,7 @@
         5708500,
         5708500
       ],
-      "last_checked": "2026-12-19T13:26:20.658299+00:00"
+      "last_checked": "2026-12-20T13:27:13.892490+00:00"
     },
     {
       "id": "royal_149",
@@ -8064,7 +8064,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:26:31.586548+00:00"
+      "last_checked": "2026-12-20T13:27:22.493723+00:00"
     },
     {
       "id": "royal_150",
@@ -8118,7 +8118,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:26:36.488791+00:00"
+      "last_checked": "2026-12-20T13:27:29.108218+00:00"
     },
     {
       "id": "royal_151",
@@ -8172,7 +8172,7 @@
         5950000,
         5950000
       ],
-      "last_checked": "2026-12-19T13:26:46.598204+00:00"
+      "last_checked": "2026-12-20T13:27:37.677835+00:00"
     },
     {
       "id": "royal_152",
@@ -8226,7 +8226,7 @@
         6312500,
         6312500
       ],
-      "last_checked": "2026-12-19T13:26:56.962406+00:00"
+      "last_checked": "2026-12-20T13:27:46.739012+00:00"
     },
     {
       "id": "royal_153",
@@ -8280,7 +8280,7 @@
         28493600,
         28493600
       ],
-      "last_checked": "2026-12-19T13:27:06.491935+00:00"
+      "last_checked": "2026-12-20T13:27:55.470488+00:00"
     },
     {
       "id": "royal_157",
@@ -8334,7 +8334,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:27:18.304564+00:00"
+      "last_checked": "2026-12-20T13:28:05.558696+00:00"
     },
     {
       "id": "royal_167",
@@ -8388,7 +8388,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:27:27.614388+00:00"
+      "last_checked": "2026-12-20T13:28:14.087515+00:00"
     },
     {
       "id": "royal_210",
@@ -8442,7 +8442,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:27:38.005003+00:00"
+      "last_checked": "2026-12-20T13:28:22.807973+00:00"
     },
     {
       "id": "royal_185",
@@ -8496,7 +8496,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:27:48.454815+00:00"
+      "last_checked": "2026-12-20T13:28:31.290468+00:00"
     },
     {
       "id": "royal_211",
@@ -8550,7 +8550,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:27:57.810268+00:00"
+      "last_checked": "2026-12-20T13:28:40.652495+00:00"
     },
     {
       "id": "royal_155",
@@ -8604,7 +8604,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:28:08.546509+00:00"
+      "last_checked": "2026-12-20T13:28:48.908935+00:00"
     },
     {
       "id": "royal_183",
@@ -8658,7 +8658,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:28:19.717009+00:00"
+      "last_checked": "2026-12-20T13:28:57.876179+00:00"
     },
     {
       "id": "royal_198",
@@ -8712,7 +8712,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:28:29.596673+00:00"
+      "last_checked": "2026-12-20T13:29:06.195227+00:00"
     },
     {
       "id": "royal_175",
@@ -8766,7 +8766,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:28:39.520395+00:00"
+      "last_checked": "2026-12-20T13:29:14.370818+00:00"
     },
     {
       "id": "royal_204",
@@ -8820,7 +8820,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:28:48.873397+00:00"
+      "last_checked": "2026-12-20T13:29:22.897883+00:00"
     },
     {
       "id": "royal_186",
@@ -8874,7 +8874,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:28:55.521244+00:00"
+      "last_checked": "2026-12-20T13:29:29.393352+00:00"
     },
     {
       "id": "royal_201",
@@ -8928,7 +8928,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:29:05.765341+00:00"
+      "last_checked": "2026-12-20T13:29:38.641473+00:00"
     },
     {
       "id": "royal_195",
@@ -8982,7 +8982,7 @@
         1000000,
         1000000
       ],
-      "last_checked": "2026-12-19T13:29:16.313764+00:00"
+      "last_checked": "2026-12-20T13:29:47.102110+00:00"
     }
   ]
 }
